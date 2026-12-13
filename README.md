@@ -10,6 +10,10 @@
 
 模型名称末尾为 **SFT**。这里保存的是官方初始化 Q0，不是本项目的 PPO checkpoint 或 Qwarm，也不包含 teacher 轨迹。
 
+## 在新机继续实验
+
+请先阅读 [新机实验接续指南](NEW_MACHINE_EXPERIMENT_GUIDE.md)：包含研究目的、已有结果、缺失工程资产、初始化阻塞、Native v2入口验收、教师预热与checkpoint要求。资产下载完成不代表训练入口已经验收。
+
 ## 在其他机器下载
 
 需要 Python 3.10+ 和 GitHub CLI (`gh`)。本仓库公开，可匿名访问仓库与 Release。下面的下载示例使用 GitHub CLI，按其提示登录后执行：
