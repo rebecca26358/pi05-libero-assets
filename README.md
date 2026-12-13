@@ -12,7 +12,7 @@
 
 ## 在其他机器下载
 
-需要 Python 3.10+ 和 GitHub CLI (`gh`)。本仓库为私有仓库，先登录具有仓库读取权限的 GitHub 账号：
+需要 Python 3.10+ 和 GitHub CLI (`gh`)。本仓库公开，可匿名访问仓库与 Release。下面的下载示例使用 GitHub CLI，按其提示登录后执行：
 
 ```bash
 gh auth login
