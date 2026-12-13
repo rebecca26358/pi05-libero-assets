@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "verified_utc": "2026-12-13T10:26:21.177221+00:00",
+  "repository": "rebecca26358/pi05-libero-assets",
+  "release_tag": "snapshot-20261213-v1",
+  "input_snapshot_verification": {
+    "model_files": 4,
+    "model_safetensors_tensors": 812,
+    "libero_files": 586,
+    "tokenizer_files": 1,
+    "upstream_hashes_all_match": true,
+    "tokenizer_matches_live_original_url": true
+  },
+  "download_client_offline_tests": {
+    "passed": 8,
+    "total": 8
+  },
+  "fresh_clone_full_restore": {
+    "passed": true,
+    "original_files_verified": 591,
+    "release_binaries_source": "locally prepared release cache; original files all SHA256 verified"
+  },
+  "github_download_roundtrip": {
+    "passed": true,
+    "groups": [
+      "tokenizer",
+      "libero"
+    ],
+    "original_files_verified": 587
+  },
+  "github_release_assets": [
+    {
+      "name": "model-snapshot.tar.part-000",
+      "asset_id": 874014383,
+      "bytes": 1073741824,
+      "sha256": "9d29139aa8893b477e95aea57eb7ec68877247f70139dc5d81493c743c89c130",
+      "github_digest": "sha256:9d29139aa8893b477e95aea57eb7ec68877247f70139dc5d81493c743c89c130",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "model-snapshot.tar.part-001",
+      "asset_id": 874027107,
+      "bytes": 1073741824,
+      "sha256": "d2aab7c16dc38ed02328019f8f28e19dad7c796de5b29adb81dc93db751289dc",
+      "github_digest": "sha256:d2aab7c16dc38ed02328019f8f28e19dad7c796de5b29adb81dc93db751289dc",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "model-snapshot.tar.part-002",
+      "asset_id": 874051048,
+      "bytes": 1073741824,
+      "sha256": "0e5abbe7a8d3c0d36ba5558b29254d189c7ad7e6bf02d7acb6878dfb7dffa170",
+      "github_digest": "sha256:0e5abbe7a8d3c0d36ba5558b29254d189c7ad7e6bf02d7acb6878dfb7dffa170",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "model-snapshot.tar.part-003",
+      "asset_id": 874051057,
+      "bytes": 1073741824,
+      "sha256": "2232021a37d442bd18ce6ac69d48cd29b7fb8c1355e91212262c42d34776fa21",
+      "github_digest": "sha256:2232021a37d442bd18ce6ac69d48cd29b7fb8c1355e91212262c42d34776fa21",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "model-snapshot.tar.part-004",
+      "asset_id": 874054668,
+      "bytes": 1073741824,
+      "sha256": "7cf874bd0b8dba3f670f32a9fa64237f6cf6fbec0f572c0d19a2179bccbfea94",
+      "github_digest": "sha256:7cf874bd0b8dba3f670f32a9fa64237f6cf6fbec0f572c0d19a2179bccbfea94",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "model-snapshot.tar.part-005",
+      "asset_id": 874066857,
+      "bytes": 1073741824,
+      "sha256": "c4ac50f347e9d9fd53ea5fc318aff356291c84a571f8a94b9549be0e1659e295",
+      "github_digest": "sha256:c4ac50f347e9d9fd53ea5fc318aff356291c84a571f8a94b9549be0e1659e295",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "model-snapshot.tar.part-006",
+      "asset_id": 874011666,
+      "bytes": 1030660096,
+      "sha256": "436e92639f173c91959c7111aebeb34644372eab79add9b3074b36913e23b7bb",
+      "github_digest": "sha256:436e92639f173c91959c7111aebeb34644372eab79add9b3074b36913e23b7bb",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "libero-assets.tar.gz",
+      "asset_id": 874011534,
+      "bytes": 238897399,
+      "sha256": "5b4469132968ebcd9c4705bc6063f4a09fb7637a0c02337cd15019c484f904cf",
+      "github_digest": "sha256:5b4469132968ebcd9c4705bc6063f4a09fb7637a0c02337cd15019c484f904cf",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "ASSET_MANIFEST.json",
+      "asset_id": 874011518,
+      "bytes": 166905,
+      "sha256": "d8da00c77e9b5237952464f097e1f3246874bb22924f368826978e9cb16f8654",
+      "github_digest": "sha256:d8da00c77e9b5237952464f097e1f3246874bb22924f368826978e9cb16f8654",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "BUNDLE_MANIFEST.json",
+      "asset_id": 874011408,
+      "bytes": 2138,
+      "sha256": "5dc8d3a36b812b8df3292f7b8a878b866f92fe87096627cbbc961c9c2541e7b9",
+      "github_digest": "sha256:5dc8d3a36b812b8df3292f7b8a878b866f92fe87096627cbbc961c9c2541e7b9",
+      "size_matches": true,
+      "hash_matches": true
+    },
+    {
+      "name": "SHA256SUMS",
+      "asset_id": 874011364,
+      "bytes": 918,
+      "sha256": "5f1b3a6ce726ed5c85687e2c800267444a3d5030e070916463c8746b8f3c6514",
+      "github_digest": "sha256:5f1b3a6ce726ed5c85687e2c800267444a3d5030e070916463c8746b8f3c6514",
+      "size_matches": true,
+      "hash_matches": true
+    }
+  ],
+  "model_upload_verification": "All seven model parts match GitHub server SHA256 digest; full model archive was restored and original model SHA256 verified locally. A full model redownload roundtrip was not performed."
+}
