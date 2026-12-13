@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "repository": "rebecca26358/pi05-libero-assets",
+  "release_tag": "snapshot-20261213-v1",
+  "groups": {
+    "model": {
+      "format": "tar-split",
+      "combined_bytes": 7473111040,
+      "combined_sha256": "bf777a701444c9bd65f1efcd3ffa84d7fa6b94bf5b3052882d88576db289f638",
+      "parts": [
+        {
+          "name": "model-snapshot.tar.part-000",
+          "bytes": 1073741824,
+          "sha256": "9d29139aa8893b477e95aea57eb7ec68877247f70139dc5d81493c743c89c130"
+        },
+        {
+          "name": "model-snapshot.tar.part-001",
+          "bytes": 1073741824,
+          "sha256": "d2aab7c16dc38ed02328019f8f28e19dad7c796de5b29adb81dc93db751289dc"
+        },
+        {
+          "name": "model-snapshot.tar.part-002",
+          "bytes": 1073741824,
+          "sha256": "0e5abbe7a8d3c0d36ba5558b29254d189c7ad7e6bf02d7acb6878dfb7dffa170"
+        },
+        {
+          "name": "model-snapshot.tar.part-003",
+          "bytes": 1073741824,
+          "sha256": "2232021a37d442bd18ce6ac69d48cd29b7fb8c1355e91212262c42d34776fa21"
+        },
+        {
+          "name": "model-snapshot.tar.part-004",
+          "bytes": 1073741824,
+          "sha256": "7cf874bd0b8dba3f670f32a9fa64237f6cf6fbec0f572c0d19a2179bccbfea94"
+        },
+        {
+          "name": "model-snapshot.tar.part-005",
+          "bytes": 1073741824,
+          "sha256": "c4ac50f347e9d9fd53ea5fc318aff356291c84a571f8a94b9549be0e1659e295"
+        },
+        {
+          "name": "model-snapshot.tar.part-006",
+          "bytes": 1030660096,
+          "sha256": "436e92639f173c91959c7111aebeb34644372eab79add9b3074b36913e23b7bb"
+        }
+      ]
+    },
+    "libero": {
+      "format": "tar.gz",
+      "parts": [
+        {
+          "name": "libero-assets.tar.gz",
+          "bytes": 238897399,
+          "sha256": "5b4469132968ebcd9c4705bc6063f4a09fb7637a0c02337cd15019c484f904cf"
+        }
+      ]
+    },
+    "tokenizer": {
+      "format": "repository-file",
+      "path": "openpi/big_vision/paligemma_tokenizer.model",
+      "bytes": 4264023,
+      "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+    }
+  }
+}
