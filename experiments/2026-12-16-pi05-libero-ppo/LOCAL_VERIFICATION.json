@@ -1,0 +1,10 @@
+{
+  "local_restore_test": {
+    "files": 6,
+    "bytes": 16134628948,
+    "status": "installed_and_verified"
+  },
+  "source_hashes_match_original_acceptance": true,
+  "training_executed": false,
+  "gpu_used": false
+}
