@@ -16,9 +16,11 @@
 
 | 实验 | 总结 | 归档检查点 | 固定评估结果 |
 | --- | --- | --- | --- |
-| 2026-12-16 π0.5 LIBERO在线PPO | [完整总结](experiments/2026-12-16-pi05-libero-ppo/ppo600/experiment_summary.md)、[500步详细报告](experiments/2026-12-16-pi05-libero-ppo/ppo500/experiment_500.md) | 400步；Release tag：`experiment-20261216-pi05-ppo400-v1`；[文件与分片清单](experiments/2026-12-16-pi05-libero-ppo/ASSET_MANIFEST.json) | success_once 176/200（88.0%）；success_end 143/200（71.5%） |
+| 2026-12-16 π0.5 LIBERO在线PPO | [完整总结](experiments/2026-12-16-pi05-libero-ppo/ppo600/experiment_summary.md)、[500步详细报告](experiments/2026-12-16-pi05-libero-ppo/ppo500/experiment_500.md) | 400步；[已发布Release](https://github.com/rebecca26358/pi05-libero-assets/releases/tag/experiment-20261216-pi05-ppo400-v1)；[文件与分片清单](experiments/2026-12-16-pi05-libero-ppo/ASSET_MANIFEST.json) | success_once 176/200（88.0%）；success_end 143/200（71.5%） |
 
 本次实际停止在564步，最新完整本地检查点为550步；本次选择400步作为归档模型，因为它在已评估检查点中综合最好。564步没有完整检查点，600步未执行。400步的once与500步并列最高，end与550步并列最高；不代表统计显著或无偏泛化保证。
+
+Release已于2026-12-16发布，16个分片和4个附加文件全部通过远端大小与SHA256核验；CPU完整解包还原全部6个原始检查点文件。记录见[完整解包验证](experiments/2026-12-16-pi05-libero-ppo/LOCAL_VERIFICATION.json)与[发布后远端验证](experiments/2026-12-16-pi05-libero-ppo/REMOTE_VERIFICATION.json)。原始Q0的`snapshot-20261213-v1`仍是Latest发布。
 
 下载并逐文件校验400步完整检查点（为分片缓存和解包结果至少预留32 GiB）：
 
