@@ -1,0 +1,5 @@
+{"started": "2026-12-15T09:15:12.641947+00:00", "command": ["/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/bin/python", "-I", "-B", "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/verify_run.py", "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500", "--report", "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/manifests/formal03_artifact_acceptance_after_fsdp_name_fix.json"]}
+/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/torch/distributed/checkpoint/utils.py:483: UserWarning: torch.distributed is disabled, unavailable or uninitialized, assuming the intent is to load in a single process.
+  return func(*args, **kwargs)
+Artifact contract passed; exclusive report: /home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/manifests/formal03_artifact_acceptance_after_fsdp_name_fix.json
+{"ended": "2026-12-15T09:17:07.371184+00:00", "exit_code": 0}

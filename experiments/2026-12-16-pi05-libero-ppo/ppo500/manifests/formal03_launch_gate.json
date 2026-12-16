@@ -1,0 +1,42 @@
+{
+  "CPU_test_status": {
+    "command": [
+      "env",
+      "LD_LIBRARY_PATH=/home/qyy569872/.conda/envs/notebook-dev/lib",
+      "CUDA_VISIBLE_DEVICES=",
+      "PYTHONDONTWRITEBYTECODE=1",
+      "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/bin/python",
+      "-I",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1",
+      "-p",
+      "test_*.py"
+    ],
+    "ended": "2026-12-14T12:11:43.363871+00:00",
+    "exit_code": 0,
+    "pid": 293933,
+    "started": "2026-12-14T12:11:13.486367+00:00"
+  },
+  "CPU_tests": 338,
+  "approved_plan": "/home/qyy569872/.qoder/plans/iron-cliff-egret.md",
+  "launch_sha256": "db642694901aa022df0cd1d3079e8f2ed9768e73f991bdeb6b8ad2a9d2bc5001",
+  "main_log": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/logs/100_formal03_q0_high_precision_500.log",
+  "only_config_change": "exclusive output results-formal-02 -> results-formal-03",
+  "original_artifacts_unchanged": {
+    "logs/093_formal02_q0_high_precision_500.log.status.json": "5678234506f3e1f101e73c8eb8853518aa0efd85248738024ccca8b0b0d8dfac",
+    "results-formal-02/q0_high_precision_500/evaluations/step_0/episodes.jsonl": "aceddb22a749e2839b146513e981eb6c8982e0707983c3594951748829a676bc",
+    "results-formal-02/q0_high_precision_500/evaluations/step_0/summary.json": "a883fbf3886b65347bf2476d2ab657acf98e80a19f13426663ea19c02a45bf13",
+    "results-formal-02/q0_high_precision_500/events.jsonl": "a3b88918e838b9a0e17cce2c4ed24e3e054cecb7b5129dc042b9eda183a2dcd3",
+    "src/RLinf-fixed/rlinf/data/schema/embodied_trajectory.py": "1fcf50078b0f17e7ce273fb61c127efc204c25ad47d85c5c5b42ca7e9b1fbf2a",
+    "src/RLinf-fixed/rlinf/scheduler/channel/hooks.py": "625da4992913306af74e2323b62b2f973deb238e307013879095c287feacdc69"
+  },
+  "overrides_sha256": "ebb5d4a805a25a95845752789da98a056cd8a816c2cacb83b06627492c91310b",
+  "protocol": "Q0 eval200 -> 500 real updates, each 32 trajectories; every100 save then eval200; no extra optimizer smoke; stop on failure",
+  "recorded_at": "2026-12-14T12:12:37.118616+00:00",
+  "training_entry_sha256": "36715eb229bfd4755797e3b9501ca029e3b14660ca9d4c2744a8bca9136dc6e6",
+  "user_authorization": "\u7ee7\u7eed"
+}

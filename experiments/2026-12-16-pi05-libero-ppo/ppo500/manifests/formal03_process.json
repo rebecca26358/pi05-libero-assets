@@ -1,0 +1,21 @@
+{
+  "automatic_restart": false,
+  "command": [
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/bin/python",
+    "-I",
+    "-B",
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/run_logged.py",
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/logs/100_formal03_q0_high_precision_500.log",
+    "/bin/bash",
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/launch.sh"
+  ],
+  "main_log": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/logs/100_formal03_q0_high_precision_500.log",
+  "main_status": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/logs/100_formal03_q0_high_precision_500.log.status.json",
+  "monitor_task_id": "bc0dg45kj",
+  "process_session": 295997,
+  "run_output": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500",
+  "started": "2026-12-14T12:14:51.332974+00:00",
+  "supervisor_pid": 295997,
+  "supervisor_stderr": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/logs/100_formal03_supervisor.stderr.log",
+  "user_authorization": "\u7ee7\u7eed"
+}

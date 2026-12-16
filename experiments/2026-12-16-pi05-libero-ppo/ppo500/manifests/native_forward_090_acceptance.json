@@ -1,0 +1,44 @@
+{
+  "status": "independently_accepted",
+  "probe": "090",
+  "started": "2026-12-14T09:02:14.532874+00:00",
+  "ended": "2026-12-14T09:06:00.540711+00:00",
+  "exit_code": 0,
+  "optimizer_updates": 0,
+  "completed_episodes": 0,
+  "ranks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "native_forward_calls_per_rank": {
+    "Engine.step": 1,
+    "Engine.rollout_step": 1
+  },
+  "actual_Adam_step_per_rank": 0,
+  "actual_scheduler_last_epoch_per_rank": 0,
+  "kernel_fallback": "error",
+  "cuda_graphs": false,
+  "private_cudnn_version": 91900,
+  "resource_samples_count": 48,
+  "all_sampled_resources_ok": true,
+  "gpu_sampled_peak_GiB": {
+    "0": 36.66302490234375,
+    "1": 37.06207275390625,
+    "2": 37.045654296875,
+    "3": 36.76434326171875
+  },
+  "cgroup_usage_sampled_peak_fraction": 0.3971659586588542,
+  "peak_is_strict": false,
+  "gpu_compute_processes_after_cleanup": [],
+  "owned_ray_temp_after_cleanup": [],
+  "formal_PPO_updates": 0,
+  "Q0_200_episode_evaluation_completed": false,
+  "formal_resume_requires_separate_confirmation": true,
+  "evidence_sha256": {
+    "logs/090_native_cuda_layout_q0_forward_preflight.log.status.json": "0874ffce0eba1da6426fc62233ce40c1423becd479eba5126a1b0e42d9e9530e",
+    "forward-preflight-02/native_q0_forward_no_updates/forward_summary.json": "cf5492f43556113d2e884e4e14a1556137dd9eefa6dce2f792bbe9f1970f1c56",
+    "forward-preflight-02/native_q0_forward_no_updates/final_states.json": "39d7ba0328e78c95277fd9b1b73ff92e22a8dfd6b846d561b47bed57fdc92472"
+  }
+}

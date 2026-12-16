@@ -1,0 +1,7 @@
+{
+  "commit": "534de60e5086563db5ffd2b1eecc30d0897bb238",
+  "tree": "6841cbe3f2de4db046c8b0375e7cb69a1084f999",
+  "verified_blobs": 2748,
+  "source": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed",
+  "provenance_type": "fixed-commit-api-archive"
+}

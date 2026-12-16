@@ -1,0 +1,50 @@
+{
+  "actor.optim.total_training_steps": {
+    "continuation": 600,
+    "source": 500
+  },
+  "env.eval.guard_evaluation_dir": {
+    "continuation": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/environment-preflight-02/native_environment_reset_render_only/evaluations",
+    "source": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/evaluations"
+  },
+  "env.eval.video_cfg.video_base_dir": {
+    "continuation": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/environment-preflight-02/video/eval",
+    "source": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/video/eval"
+  },
+  "env.train.video_cfg.video_base_dir": {
+    "continuation": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/environment-preflight-02/video/train",
+    "source": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/video/train"
+  },
+  "runner.logger.experiment_name": {
+    "continuation": "native_environment_reset_render_only",
+    "source": "q0_high_precision_500"
+  },
+  "runner.logger.log_path": {
+    "continuation": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/environment-preflight-02",
+    "source": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03"
+  },
+  "runner.max_ckpt_to_keep": {
+    "continuation": 2,
+    "source": 5
+  },
+  "runner.max_epochs": {
+    "continuation": 600,
+    "source": 500
+  },
+  "runner.max_steps": {
+    "continuation": 600,
+    "source": 500
+  },
+  "runner.per_worker_log_path": {
+    "continuation": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/environment-preflight-02/worker_logs",
+    "source": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/worker_logs"
+  },
+  "runner.resume_dir": {
+    "continuation": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_500",
+    "source": null
+  },
+  "runner.val_check_interval": {
+    "continuation": 50,
+    "source": 100
+  }
+}

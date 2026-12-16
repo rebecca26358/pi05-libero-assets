@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "repository": "rebecca26358/pi05-libero-assets",
+  "release_tag": "experiment-20261216-pi05-ppo400-v1",
+  "experiment_id": "2026-12-16-pi05-libero-ppo",
+  "assets": {
+    "checkpoint400": {
+      "kind": "rlinf-native-complete-checkpoint",
+      "global_step": 400,
+      "install_subdir": "checkpoints/global_step_400",
+      "file_count": 6,
+      "total_bytes": 16134628948,
+      "files": [
+        {
+          "path": "actor/dcp_checkpoint/.metadata",
+          "bytes": 530529,
+          "sha256": "c17ebaed899c543cd141f6eb8a06d4171d2498b9a6d55e23d8b8749066229f19"
+        },
+        {
+          "path": "actor/dcp_checkpoint/__0_0.distcp",
+          "bytes": 2291913757,
+          "sha256": "1b3bf001c2c671bd6ce3af69e696a505c823e600e319244616f45c288301c9c0"
+        },
+        {
+          "path": "actor/dcp_checkpoint/__1_0.distcp",
+          "bytes": 2296344005,
+          "sha256": "2f9b54334bc262f294972abf6c45b22155b93d32aa91140c539aa6d8a47be83f"
+        },
+        {
+          "path": "actor/dcp_checkpoint/__2_0.distcp",
+          "bytes": 2296353682,
+          "sha256": "c77862057bdd174c40a7d7e6bd36167f9547ba01a9e11c0932a06ba2d0ba07ee"
+        },
+        {
+          "path": "actor/dcp_checkpoint/__3_0.distcp",
+          "bytes": 2291938941,
+          "sha256": "02eb3cd92c4612b12a78f2ba8a94b8aa7a261850205324893fcef3f79d8b6d6b"
+        },
+        {
+          "path": "actor/model_state_dict/full_weights.pt",
+          "bytes": 6957548034,
+          "sha256": "d4c3306fff520b88506e829202d45ef8edeb4a4305c5063c791e73fa928315a8"
+        }
+      ],
+      "rlinf_commit": "534de60e5086563db5ffd2b1eecc30d0897bb238",
+      "phyai_commit": "747da4d2ef28a1d3cd88a58c57f5c26220e610fc",
+      "evaluation": {
+        "episodes": 200,
+        "success_once": 176,
+        "success_end": 143
+      },
+      "restore_scope": "model, optimizer, scheduler and four actor-rank RNG states; no simulator or environment-private RNG state"
+    }
+  }
+}

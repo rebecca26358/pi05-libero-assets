@@ -1,0 +1,80 @@
+{
+  "scope": "Hashes of delivered reports, analysis scripts, derived assets and the user-stop index; excludes itself and matplotlib font cache.",
+  "files": [
+    {
+      "path": "experiment_500.md",
+      "bytes": 100509,
+      "sha256": "73a6337f53698dc3e1187dfe238fe6f32aaefd85a4763ef3ab641389099e89bd"
+    },
+    {
+      "path": "../ppo600-20261215-a1/experiment_summary.md",
+      "bytes": 14216,
+      "sha256": "0d0cba81cfe681b06831fa81d9d8c903cb5b5e71e527ca880fb89baa407224c3"
+    },
+    {
+      "path": "../ppo600-20261215-a1/manifests/supervision_formal02.json",
+      "bytes": 2267,
+      "sha256": "8164450638b56b2d528afd035e737e2fd60a6f7e9ec650bfc257283b0c28fe8d"
+    },
+    {
+      "path": "report-assets-500/SHA256SUMS",
+      "bytes": 15261,
+      "sha256": "5202d47577cd020b3c95302c210254c04a2dd5e5315f2706cabba930e657f5a7"
+    },
+    {
+      "path": "report-assets-500/artifact_index.json",
+      "bytes": 23246,
+      "sha256": "da989c408ecb92f9b663e643f4d728b20b7397b2f6cda998100770fd46bebcb7"
+    },
+    {
+      "path": "report-assets-500/delivery_validation.json",
+      "bytes": 872,
+      "sha256": "e36181f369ffc00c38d18bd14c9947592be7a82586574e13805f0c1b6e5a77db"
+    },
+    {
+      "path": "report-assets-500/evidence_summary.json",
+      "bytes": 42818,
+      "sha256": "eee9cf2401c7c2c91fe32082201d6ad2319aa759adac5a63305aa110df945202"
+    },
+    {
+      "path": "report-assets-500/loss.csv",
+      "bytes": 278073,
+      "sha256": "a81fb80fb46497478561359b4877f2b5d8d47c5d54fc65009caf082d995c20aa"
+    },
+    {
+      "path": "report-assets-500/loss.png",
+      "bytes": 771908,
+      "sha256": "28ce5bc6ede13eeec3661df204d4586fe8d1ac13be52f43a1335d94a24ebbbde"
+    },
+    {
+      "path": "report-assets-500/loss_summary.json",
+      "bytes": 343276,
+      "sha256": "f20676889a60f072713c048b108e943256cf95b0ac49defd42915751296c8a3c"
+    },
+    {
+      "path": "report-assets-500/loss_tests.log",
+      "bytes": 1265,
+      "sha256": "8749420510f678f7ad2ab628917d8cc043d56d7f28d697114b933b87e397b99b"
+    },
+    {
+      "path": "report-assets-500/source_assets_verification.json",
+      "bytes": 130194,
+      "sha256": "8c41eeefecdda05baa57719b31260f918d3f4c498ada451daf6658ad71bbbc98"
+    },
+    {
+      "path": "report-assets-500/update_contract_checks.json",
+      "bytes": 333,
+      "sha256": "88c7db398580b8000403df37ba8331130008dde059a3b568341494e91b719e60"
+    },
+    {
+      "path": "../ppo600-20261215-a1/analyze_loss.py",
+      "bytes": 12909,
+      "sha256": "8b28917f89d504bad9eb6cae230ada9b3757a4b31b7229573bccc6cff20cb2fd"
+    },
+    {
+      "path": "../ppo600-20261215-a1/test_analyze_loss.py",
+      "bytes": 18394,
+      "sha256": "1c060386ca67dd852f453119d1ddc0b5e80dd5e9a0c6ecebf48fc79f856baafb"
+    }
+  ]
+}

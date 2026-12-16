@@ -1,0 +1,56 @@
+{
+  "private_tokenizer": {
+    "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/openpi/models/tokenizer.py",
+    "before_sha256": "965be8b3c393a6811875bbc32da9e01a5d01cc2f87802de801cf7293e049748c",
+    "after_sha256": "8dde328fdc3f5951bcaca3eb5c7bf0c9ca3a697415713667b8fa864bf9dd5c41",
+    "full_import_test": "pending"
+  },
+  "libero_config_path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/libero-config",
+  "libero_config_sha256": "83f8092792df3ccb7b8f63ee96e1f63d0c7f0d83de006c79b91e1962bad0ab72",
+  "bddl_files": 10,
+  "pruned_initial_state_files": 10,
+  "initial_state_files": [
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "sha256": "cbbc73792ce546c9bec181fd328a411d3183074840b282671dee481511381d0a"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.pruned_init",
+      "sha256": "27d5b81d739f969e40c72b6c88699e57a91ea61209946b21c593aae5990689cb"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.pruned_init",
+      "sha256": "deef3df529e0bb57658b973bbb3baf02b02922db065c025a73ebfcd11eb54d46"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.pruned_init",
+      "sha256": "ab86fb7b5942dc0fec762eae57e72bf636106b1c10ad8ce57227723d8eb9a81b"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.pruned_init",
+      "sha256": "f43df2d80042130ac8770590d83f1a1e6fd4df7479aebc392aa2ed6e3bd0b83e"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "sha256": "9b6927b6ef03460ab055141e1a1154ad85e5e290058d8ed3a8a314aff911f864"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.pruned_init",
+      "sha256": "0627f5f5ce3ef23be546571012be8ef603d93bcb4032bc80feb34937ba580140"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.pruned_init",
+      "sha256": "2d2c50b7dcbf861fffa94d576f217ed34153e57487010d7a109a220d4d97189b"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.pruned_init",
+      "sha256": "ea9cba2814bc166f3682f3f5a97329467839bcf584069cd419191b6c17adae25"
+    },
+    {
+      "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/libero/libero/init_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.pruned_init",
+      "sha256": "08b0ac928dcc524a66d963851a6a4eece9aeb782b38466006e403a70e3287867"
+    }
+  ],
+  "egl_library": "/usr/lib64/libEGL_nvidia.so.580.82.07",
+  "egl_runtime_test": "pending"
+}

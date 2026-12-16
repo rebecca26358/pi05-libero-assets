@@ -1,0 +1,72 @@
+{
+  "status": "fsdp_name_fix_and_artifact_contract_passed",
+  "run_directory": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500",
+  "failure": {
+    "log": "logs/101_formal03_artifact_verification.log",
+    "log_sha256": "21b1c299f9653d5d53cbf036204e1f77cab4afa25aba0425a5b49600de89aa91",
+    "exit_code": 1,
+    "error": "VerificationError: Missing/too few model metadata keys",
+    "cause": "Startup named_parameters retained FSDP wrapper path segments, while native PyTorch checkpoint state dictionaries used canonical names."
+  },
+  "normalization": {
+    "module_class": "torch.distributed.fsdp.fully_sharded_data_parallel.FullyShardedDataParallel",
+    "rule": "Remove an exact _fsdp_wrapped_module path segment only when startup modules identifies its parent as the actual FSDP class.",
+    "checkpoint_steps": [100, 200, 300, 400, 500],
+    "each_checkpoint_model_tensors": 675,
+    "each_checkpoint_optimizer_states": 198,
+    "normalized_startup_model_name_shape_dtype_equal_all_five": true,
+    "normalized_trainable_names_equal_optimizer_names_all_five": true,
+    "canonical_name_collisions_rejected": true,
+    "ordinary_same_name_modules_preserved": true,
+    "missing_model_keys_still_rejected": true
+  },
+  "source_evidence": [
+    "worker_guard.py:_model_evidence records registered named_parameters and actual module classes",
+    "src/RLinf-fixed/rlinf/hybrid_engines/fsdp/strategy/base.py:save_checkpoint uses native DCP Checkpoint and get_model_state_dict",
+    "runtime/venv/lib/python3.12/site-packages/torch/distributed/checkpoint/state_dict.py:_get_fqns removes wrapper segments during FSDP traversal"
+  ],
+  "modified_files": {
+    "verify_run.py": {
+      "before_path": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_fsdp_name_fix_verify_run.py",
+      "before_sha256": "67b01dd023525bb1ada46819052a9353ff5e9b9d3bf27a23548143d5d9940222",
+      "after_sha256": "aa25452417c247fd2ec24dd810f8caeaca3f0afad45bde7a212b52f5f6e175c2"
+    },
+    "test_verify_run.py": {
+      "before_path": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_fsdp_name_fix_test_verify_run.py",
+      "before_sha256": "878be1960d0c9ffa33d94cb8647491269119b0f1356766b01ca2f549b52e2886",
+      "after_sha256": "e9e6b7365801302368b9111f31ed0eeaa9aafab1d1b99cb21c63b98f13063885"
+    }
+  },
+  "unchanged_runtime_files": {
+    "launch.sh": "db642694901aa022df0cd1d3079e8f2ed9768e73f991bdeb6b8ad2a9d2bc5001",
+    "train_500.py": "36715eb229bfd4755797e3b9501ca029e3b14660ca9d4c2744a8bca9136dc6e6",
+    "eval_guard.py": "752dc82510b40ffccbfa6d7296ca6e99cecba59f3d38e640c4927c91f7c6362e",
+    "ppo500_overrides.yaml": "ebb5d4a805a25a95845752789da98a056cd8a816c2cacb83b06627492c91310b",
+    "guard_runner.py": "3163692fcdb02df744ff7a0e0e6fcb34d4dd925e0902de3017cfacfd6f7346ea",
+    "train_env_guard.py": "86e31ef17fa2fb37b7f83dc6b83e34d66c2e95af2dec98efea2bc54b4cd7e259",
+    "worker_guard.py": "07e79454cff8beff73dd35d881fa6abb4bb0949b3efa8ca047d634df55b3a009"
+  },
+  "cpu_contracts": {
+    "log": "logs/102_formal03_fsdp_name_cpu_contracts.log",
+    "log_sha256": "8cf89c1eb1b956a90132df36fbc5133fd71dffe3ee103d42d582523453f26759",
+    "tests": 344,
+    "exit_code": 0,
+    "real_optimizer_updates": 0,
+    "real_evaluations": 0
+  },
+  "artifact_verification": {
+    "log": "logs/103_formal03_artifact_verification.log",
+    "log_sha256": "2e5ff5f0d979f61e1f493d7f29edaa4c37de048689d9cd5655fee21e4a04478e",
+    "report": "manifests/formal03_artifact_acceptance_after_fsdp_name_fix.json",
+    "report_sha256": "02ccae13893572873949c97794c839d30c8fadc75fb01982e360efc15e1faa53",
+    "exit_code": 0,
+    "ended": "2026-12-15T09:17:07.371184+00:00",
+    "completed_updates": 500,
+    "trajectories": 16000,
+    "evaluation_episodes": 1200,
+    "checkpoints": 5,
+    "cuda_initialized": false,
+    "input_artifact_snapshot_unchanged": true,
+    "scope": "Trusted local artifact acceptance; all full_weights tensors checked for finiteness, DCP model values compared by deterministic tensor sampling only; Adam moment payloads not loaded. No additional training or evaluation and no independent online/Q0 provenance attestation."
+  }
+}

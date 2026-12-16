@@ -1,0 +1,25 @@
+{
+  "approved_plan": "/home/qyy569872/.qoder/plans/iron-cliff-egret.md",
+  "unchanged_formal_sources": {
+    "train_500.py": "36715eb229bfd4755797e3b9501ca029e3b14660ca9d4c2744a8bca9136dc6e6",
+    "guard_runner.py": "42212da102250ad169e60a47bc500837c594bb64f3bc9891202a6388b0aa13a5",
+    "worker_guard.py": "e22ee594742c59558c051685ecfa3ad90fcb6bb38483e82d3ae0936dc1a358de",
+    "train_env_guard.py": "6498fd6251791b01b4a98e230b8c0b99ff816eb95847c296f8d780dee7692b77",
+    "launch.sh": "db642694901aa022df0cd1d3079e8f2ed9768e73f991bdeb6b8ad2a9d2bc5001",
+    "cudnn_probe_workers.py": "000f23b534a885453f366a405dfcb46e16ee13ba2570d0db7b6fa0bc7586299d"
+  },
+  "prior_forward_probe_sha256": "32b14ebe40edd6c67f406e22fb13c65a086cd930b1e8f6e1b0c201fff108e2ab",
+  "new_forward_probe_sha256": "e525d11ce65716280f432deb5d38bd1aedef7583e3fabce22610e7582cf355d4",
+  "probe_change": "Exclusive output directory only: forward-preflight-01 to forward-preflight-02",
+  "runtime_change": "Private runtime/cuda128/lib64 symlink to lib, no system or package code changes",
+  "prior_exit_codes": {
+    "080_formal_q0_high_precision_500": 138,
+    "086_native_cudnn_q0_forward_preflight": 1,
+    "087_private_cuda_link_layout_preflight": 0,
+    "088_cuda_layout_cpu_contracts": 0,
+    "089_cuda_layout_forward_probe_cpu_contracts": 0
+  },
+  "formal_restart_authorized": false,
+  "formal_optimizer_updates": 0,
+  "next_probe": "090_native_cuda_layout_q0_forward_preflight"
+}

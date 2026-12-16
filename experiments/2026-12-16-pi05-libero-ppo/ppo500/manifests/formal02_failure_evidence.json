@@ -1,0 +1,145 @@
+{
+  "actual_093_actor_to_environment_mapping_known": false,
+  "actual_093_lengths_arrays_known": false,
+  "approved_plan": "/home/qyy569872/.qoder/plans/iron-cliff-egret.md",
+  "automatic_restart_performed": false,
+  "checkpoints": 0,
+  "completed_updates": 0,
+  "diagnosis": "The private same-rank actor/environment comparison contradicts native least_loaded routing; the identical rank=1 lengths error was independently reproduced on CPU for valid source completion order [0,2,1,3]. This order is synthetic, not the unrecorded 093 order.",
+  "formal_resume_requires_separate_user_confirmation": true,
+  "main_status": {
+    "command": [
+      "/bin/bash",
+      "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/launch.sh"
+    ],
+    "ended": "2026-12-14T09:36:20.941010+00:00",
+    "exit_code": 1,
+    "pid": 196872,
+    "started": "2026-12-14T09:26:35.308882+00:00"
+  },
+  "original_artifact_and_native_routing_hashes_unchanged": {
+    "logs/093_formal02_q0_high_precision_500.log.status.json": "5678234506f3e1f101e73c8eb8853518aa0efd85248738024ccca8b0b0d8dfac",
+    "results-formal-02/q0_high_precision_500/evaluations/step_0/episodes.jsonl": "aceddb22a749e2839b146513e981eb6c8982e0707983c3594951748829a676bc",
+    "results-formal-02/q0_high_precision_500/evaluations/step_0/summary.json": "a883fbf3886b65347bf2476d2ab657acf98e80a19f13426663ea19c02a45bf13",
+    "results-formal-02/q0_high_precision_500/events.jsonl": "a3b88918e838b9a0e17cce2c4ed24e3e054cecb7b5129dc042b9eda183a2dcd3",
+    "src/RLinf-fixed/rlinf/data/schema/embodied_trajectory.py": "1fcf50078b0f17e7ce273fb61c127efc204c25ad47d85c5c5b42ca7e9b1fbf2a",
+    "src/RLinf-fixed/rlinf/scheduler/channel/hooks.py": "625da4992913306af74e2323b62b2f973deb238e307013879095c287feacdc69"
+  },
+  "periodic_evaluations": 0,
+  "q0_evaluation": {
+    "episodes": 200,
+    "once_but_end_failed": 17,
+    "success_end": 0.75,
+    "success_end_count": 150,
+    "success_once": 0.835,
+    "success_once_count": 167
+  },
+  "recorded_at": "2026-12-14T09:59:56.767595+00:00",
+  "run": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-02/q0_high_precision_500",
+  "stopped_event": {
+    "actor_state_query_error": null,
+    "actual_actor_states": [
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "0": 198
+          },
+          "max": 0,
+          "min": 0,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 0,
+        "completed": 0,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 0,
+        "pre_calls": 0,
+        "rank": 0,
+        "running": false,
+        "scheduler_last_epoch": 0,
+        "step": 0,
+        "training_attempts": 0
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "0": 198
+          },
+          "max": 0,
+          "min": 0,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 0,
+        "completed": 0,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 0,
+        "pre_calls": 0,
+        "rank": 1,
+        "running": false,
+        "scheduler_last_epoch": 0,
+        "step": 0,
+        "training_attempts": 0
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "0": 198
+          },
+          "max": 0,
+          "min": 0,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 0,
+        "completed": 0,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 0,
+        "pre_calls": 0,
+        "rank": 2,
+        "running": false,
+        "scheduler_last_epoch": 0,
+        "step": 0,
+        "training_attempts": 0
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "0": 198
+          },
+          "max": 0,
+          "min": 0,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 0,
+        "completed": 0,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 0,
+        "pre_calls": 0,
+        "rank": 3,
+        "running": false,
+        "scheduler_last_epoch": 0,
+        "step": 0,
+        "training_attempts": 0
+      }
+    ],
+    "completed_updates": 0,
+    "error": "Actor/environment trajectory mismatch: rank=1, field=lengths",
+    "error_type": "RuntimeError",
+    "kind": "stopped"
+  },
+  "updates_jsonl_bytes": 0
+}

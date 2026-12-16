@@ -1,0 +1,24 @@
+{
+  "launched_at": "2026-12-16T05:00:55.267329+00:00",
+  "logger_pid": 1564058,
+  "session_id": 1564058,
+  "process_group_id": 1564058,
+  "command": [
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/bin/python",
+    "-I",
+    "-B",
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/run_logged.py",
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/logs/021_continuation.log",
+    "/bin/bash",
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/launch.sh"
+  ],
+  "stdin": "DEVNULL",
+  "stdout": "DEVNULL; run_logged persists training output in main_log",
+  "stderr": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/logs/021_detached.stderr.log",
+  "main_log": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/logs/021_continuation.log",
+  "main_status": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/logs/021_continuation.log.status.json",
+  "run_directory": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/results-formal-02/resume500_high_precision_600",
+  "resume_dir": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_500",
+  "old_failed_run": "results-formal-01",
+  "automatic_restart": false
+}

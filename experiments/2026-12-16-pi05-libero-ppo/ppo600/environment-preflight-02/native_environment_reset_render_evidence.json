@@ -1,0 +1,1956 @@
+{
+  "address": "127.0.0.1:42009",
+  "chunk_steps": 0,
+  "cleanup": {
+    "gpu_compute_pids": {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": []
+    },
+    "owned_ray_directory_removed": true,
+    "private_ray_head_shutdown": true,
+    "ray_driver_shutdown": true
+  },
+  "environment_workers": [
+    {
+      "cuda_device_order": "PCI_BUS_ID",
+      "cuda_visible_devices": "0",
+      "eval_env_classes": [
+        "eval_guard.GuardLiberoEnv"
+      ],
+      "module_paths": {
+        "env_worker": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed/rlinf/workers/env/env_worker.py",
+        "eval_guard": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/eval_guard.py",
+        "libero_env": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed/rlinf/envs/sim/libero/libero_env.py",
+        "torch": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/torch/__init__.py",
+        "train_env_guard": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/train_env_guard.py"
+      },
+      "nvidia_visible_devices": "3,5,6,7",
+      "rank": 0,
+      "train_env_classes": [
+        "train_env_guard.GuardTrainLiberoEnv"
+      ],
+      "visible_gpu_mapping": [
+        {
+          "logical_index": 0,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_memory": 85094825984,
+          "uuid": "36e2e126-09f9-8022-7aa4-64e25795f514",
+          "visible_device_token": "0"
+        }
+      ],
+      "worker_class": "train_env_guard.GuardTrainingEnvWorker"
+    },
+    {
+      "cuda_device_order": "PCI_BUS_ID",
+      "cuda_visible_devices": "1",
+      "eval_env_classes": [
+        "eval_guard.GuardLiberoEnv"
+      ],
+      "module_paths": {
+        "env_worker": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed/rlinf/workers/env/env_worker.py",
+        "eval_guard": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/eval_guard.py",
+        "libero_env": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed/rlinf/envs/sim/libero/libero_env.py",
+        "torch": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/torch/__init__.py",
+        "train_env_guard": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/train_env_guard.py"
+      },
+      "nvidia_visible_devices": "3,5,6,7",
+      "rank": 1,
+      "train_env_classes": [
+        "train_env_guard.GuardTrainLiberoEnv"
+      ],
+      "visible_gpu_mapping": [
+        {
+          "logical_index": 0,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_memory": 85094825984,
+          "uuid": "569459d3-5026-d2d9-5d8b-da0b197bdfa9",
+          "visible_device_token": "1"
+        }
+      ],
+      "worker_class": "train_env_guard.GuardTrainingEnvWorker"
+    },
+    {
+      "cuda_device_order": "PCI_BUS_ID",
+      "cuda_visible_devices": "2",
+      "eval_env_classes": [
+        "eval_guard.GuardLiberoEnv"
+      ],
+      "module_paths": {
+        "env_worker": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed/rlinf/workers/env/env_worker.py",
+        "eval_guard": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/eval_guard.py",
+        "libero_env": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed/rlinf/envs/sim/libero/libero_env.py",
+        "torch": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/torch/__init__.py",
+        "train_env_guard": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/train_env_guard.py"
+      },
+      "nvidia_visible_devices": "3,5,6,7",
+      "rank": 2,
+      "train_env_classes": [
+        "train_env_guard.GuardTrainLiberoEnv"
+      ],
+      "visible_gpu_mapping": [
+        {
+          "logical_index": 0,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_memory": 85094825984,
+          "uuid": "5842435b-3fa3-42d7-7d9f-f0a7ec9e1eb8",
+          "visible_device_token": "2"
+        }
+      ],
+      "worker_class": "train_env_guard.GuardTrainingEnvWorker"
+    },
+    {
+      "cuda_device_order": "PCI_BUS_ID",
+      "cuda_visible_devices": "3",
+      "eval_env_classes": [
+        "eval_guard.GuardLiberoEnv"
+      ],
+      "module_paths": {
+        "env_worker": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed/rlinf/workers/env/env_worker.py",
+        "eval_guard": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/eval_guard.py",
+        "libero_env": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/src/RLinf-fixed/rlinf/envs/sim/libero/libero_env.py",
+        "torch": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/lib/python3.12/site-packages/torch/__init__.py",
+        "train_env_guard": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo600-20261215-a1/train_env_guard.py"
+      },
+      "nvidia_visible_devices": "3,5,6,7",
+      "rank": 3,
+      "train_env_classes": [
+        "train_env_guard.GuardTrainLiberoEnv"
+      ],
+      "visible_gpu_mapping": [
+        {
+          "logical_index": 0,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_memory": 85094825984,
+          "uuid": "59613f87-148c-1505-40fd-c77b607f7591",
+          "visible_device_token": "3"
+        }
+      ],
+      "worker_class": "train_env_guard.GuardTrainingEnvWorker"
+    }
+  ],
+  "eval_slots_per_rank": 5,
+  "evaluated_episodes": 0,
+  "model_workers": 0,
+  "native_resets": 8,
+  "optimizer_updates": 0,
+  "rendered_image_slots": 104,
+  "reset_render_workers": [
+    {
+      "environments": [
+        {
+          "elapsed_steps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "images": {
+            "main_images": {
+              "batch_shape": [
+                8,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 241,
+                  "min": 5,
+                  "sha256": "3de190a27606d8379d5a028459bf159eb6574e4e81a95a82e7db9d52c31a95ba",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "cbd67830391211951125b2005e3c4175fc078931b07d1f746c3a13893cf8f2c8",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 237,
+                  "min": 4,
+                  "sha256": "19d527878316c871702762ac9544a72ac07b81190fe4bb60dd0a6140b1ee910b",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "e97ae332a67c7be0acab63eb52be8c2a491a91018af26a8ff8db84588217d4c1",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "54c1820233aa285f4cb6fc3e05db7cf246f5b01fe36a44b5f3b71c806e057cbc",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                },
+                {
+                  "max": 237,
+                  "min": 1,
+                  "sha256": "3720f31683d3e22e60b5f322b30dc4fedb18d78f18955b4b36f7fbfee05855cc",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 5
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "a2922d4d2c4b904be3bbe84b21496d26a8f48828bc349ba82935ee1864955d27",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 6
+                },
+                {
+                  "max": 238,
+                  "min": 3,
+                  "sha256": "1bc8e9617307bd272d65d631cf92a312953e4442fcdd559a8dc95d770b7a6b09",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 7
+                }
+              ]
+            },
+            "wrist_images": {
+              "batch_shape": [
+                8,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 248,
+                  "min": 0,
+                  "sha256": "a8b577b10be591d66c4b588b7d7183341d4f80e44a53c0e64d95ffce19da9570",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 244,
+                  "min": 0,
+                  "sha256": "e67c1b9c2ddd47306474f54c4d66523075b250993d30afe2dc93ac117e4f6186",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 232,
+                  "min": 2,
+                  "sha256": "98dc2b55bd7e931a538ce9a6fbf1fa81100c08018f0caa4b24e5c41df7794a24",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 243,
+                  "min": 0,
+                  "sha256": "9f469a2eafbbdb32b5e9aa8ca2b2eadcd69e473fed86c5704d7ff41baef889d5",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 245,
+                  "min": 1,
+                  "sha256": "b1fd330ebe1c2c9502c401619b6e22d39cc239acf6ec152f9375a0e096fd3cf6",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                },
+                {
+                  "max": 245,
+                  "min": 0,
+                  "sha256": "31cf096a4a0fd73f1ccb87c75216a50ad9ca4a439b81607c1910bd390dc4f89d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 5
+                },
+                {
+                  "max": 249,
+                  "min": 0,
+                  "sha256": "acb460bb632d2a531c5c1608cb08a02b470d14d12b42429f36c460d2092afe6e",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 6
+                },
+                {
+                  "max": 245,
+                  "min": 0,
+                  "sha256": "00bd183347507e30a0b667bf737e6fb78ecd0363df01103e6539ca7f7846e45c",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 7
+                }
+              ]
+            }
+          },
+          "mode": "train",
+          "native_reset_wait_steps": 15,
+          "native_resets": 1,
+          "slots": 8,
+          "tasks": [
+            {
+              "slot": 0,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 25
+            },
+            {
+              "slot": 1,
+              "task_description": "pick up the black bowl next to the cookie box and place it on the plate",
+              "task_id": 6,
+              "trial_id": 18
+            },
+            {
+              "slot": 2,
+              "task_description": "pick up the black bowl on the ramekin and place it on the plate",
+              "task_id": 5,
+              "trial_id": 5
+            },
+            {
+              "slot": 3,
+              "task_description": "pick up the black bowl from table center and place it on the plate",
+              "task_id": 2,
+              "trial_id": 34
+            },
+            {
+              "slot": 4,
+              "task_description": "pick up the black bowl on the cookie box and place it on the plate",
+              "task_id": 3,
+              "trial_id": 3
+            },
+            {
+              "slot": 5,
+              "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "task_id": 0,
+              "trial_id": 20
+            },
+            {
+              "slot": 6,
+              "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "task_id": 0,
+              "trial_id": 37
+            },
+            {
+              "slot": 7,
+              "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "task_id": 0,
+              "trial_id": 8
+            }
+          ]
+        },
+        {
+          "elapsed_steps": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "images": {
+            "main_images": {
+              "batch_shape": [
+                5,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "82e87e8dc3a2fb67656268e287dd020aed3c82d827c45ece305c4bc9b3bfbd4f",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 240,
+                  "min": 5,
+                  "sha256": "bc73ed2eb9e26eb64c9cc2ed8656eeabff4ca041be546db690e5123a4ce76900",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 238,
+                  "min": 5,
+                  "sha256": "768e039c814661f23208bab6f1e8a7ef51d9ae208379b9c20f9f9af6db00ccfe",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 238,
+                  "min": 5,
+                  "sha256": "176b4f3ef48628e5bea15d5aa28b33bd6b077b5c504b5ddeff3695be8398b751",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 245,
+                  "min": 5,
+                  "sha256": "78c2c8b983b4abdb2f41d75d1bfc4325c0f00dbb9ed609e7cdde28d5574cc28b",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                }
+              ]
+            },
+            "wrist_images": {
+              "batch_shape": [
+                5,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 245,
+                  "min": 0,
+                  "sha256": "e979acdafc60d8fb24b8daf3b681e4d1153373c721c7d18b4aed82bf58a8282c",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 242,
+                  "min": 0,
+                  "sha256": "cb51c5b2ff9432d86d6ea2c1d93a6ab5363be17b0bb083e821afdd7848ceea22",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 243,
+                  "min": 0,
+                  "sha256": "99900b47aef316c680ab4c481f7c8b07a3aca33f0db7f07d80de926f20348cfb",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 244,
+                  "min": 0,
+                  "sha256": "22e1c623aa0beb4e1bc93609827b83d1ffd31de49e2bdf23b3775d1d1af1d01d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 243,
+                  "min": 0,
+                  "sha256": "665a17cd81f474d74dc8657df8d5620184aff3caada13979e7ec21c6e307ca44",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                }
+              ]
+            }
+          },
+          "mode": "eval",
+          "native_reset_wait_steps": 15,
+          "native_resets": 1,
+          "slots": 5,
+          "tasks": [
+            {
+              "slot": 0,
+              "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "task_id": 0,
+              "trial_id": 0
+            },
+            {
+              "slot": 1,
+              "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+              "task_id": 4,
+              "trial_id": 0
+            },
+            {
+              "slot": 2,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 0
+            },
+            {
+              "slot": 3,
+              "task_description": "pick up the black bowl from table center and place it on the plate",
+              "task_id": 2,
+              "trial_id": 1
+            },
+            {
+              "slot": 4,
+              "task_description": "pick up the black bowl next to the cookie box and place it on the plate",
+              "task_id": 6,
+              "trial_id": 1
+            }
+          ]
+        }
+      ],
+      "eval_rounds": 0,
+      "rank": 0,
+      "train_rounds": 0,
+      "trajectory_step": 0
+    },
+    {
+      "environments": [
+        {
+          "elapsed_steps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "images": {
+            "main_images": {
+              "batch_shape": [
+                8,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 237,
+                  "min": 3,
+                  "sha256": "daa63a3befdf54c0d8cf8826ea3235ca423d40b56de00d0a0dcb53186e57fdf2",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 237,
+                  "min": 4,
+                  "sha256": "0195b80c77ebf1350053a851d5c29721e7a01af0dbba3dcfa76547bdaafb8987",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 238,
+                  "min": 5,
+                  "sha256": "4847f95de4b852f55239f3f50a3602b7021de3f04b168d97ecb38646daaae60c",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 245,
+                  "min": 4,
+                  "sha256": "a4d2716f40795e714ed07320994f5175f6192a4a6d7d24be31c2d8c282f77ef5",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 239,
+                  "min": 4,
+                  "sha256": "d0648aeea8c4fe3deb9c2f1fe93ace88e8def29477daf51038e9ea11745834bb",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                },
+                {
+                  "max": 237,
+                  "min": 3,
+                  "sha256": "984e447eba79bff3adfa1cb4c653019fe5011b8d404b236fc10741d587390690",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 5
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "ebcfeda8521b32fb12c29055b722222a9e93f78036f46984efa5feea0759ec89",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 6
+                },
+                {
+                  "max": 238,
+                  "min": 5,
+                  "sha256": "67b5f348af611dfd6c8011d6aad026fb0791cdb3d56985f2fa34d8cad8d96058",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 7
+                }
+              ]
+            },
+            "wrist_images": {
+              "batch_shape": [
+                8,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 243,
+                  "min": 0,
+                  "sha256": "8ffd7d9623cc026c794deabcdcca4829c0f429735fb2720960bcc5da30b85684",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 232,
+                  "min": 2,
+                  "sha256": "eeda87e55e327e395cfe90252a0293f9ca32c2167bb64d55693f121149b9efcc",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 246,
+                  "min": 0,
+                  "sha256": "8209b23c5fa0308d9bdf84120368468e7ae803ee3efde2cca09c56f64056bdf1",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 242,
+                  "min": 0,
+                  "sha256": "d72cb328e00d88c7a5b9cb2494e608f35b8edb2688a79cb843d7d9378bdf6909",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 250,
+                  "min": 0,
+                  "sha256": "855e27256f0d944df28a56ff5292707371de7a80434ec3a63674f5af2c51dc4d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                },
+                {
+                  "max": 244,
+                  "min": 0,
+                  "sha256": "f2aeb558f1be8e16aa629131c293c83df533b974027a4a5cd7394c43486ca576",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 5
+                },
+                {
+                  "max": 247,
+                  "min": 0,
+                  "sha256": "33cf9412e895958c735484b9dd61ba533fbd1a86833cb221b868b19a234a3bcd",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 6
+                },
+                {
+                  "max": 246,
+                  "min": 0,
+                  "sha256": "6d686fb13872d5ff4547b23d6c6c04f7546f9c1b1acdfed7a4009ffa9d2485bb",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 7
+                }
+              ]
+            }
+          },
+          "mode": "train",
+          "native_reset_wait_steps": 15,
+          "native_resets": 1,
+          "slots": 8,
+          "tasks": [
+            {
+              "slot": 0,
+              "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+              "task_id": 4,
+              "trial_id": 36
+            },
+            {
+              "slot": 1,
+              "task_description": "pick up the black bowl on the ramekin and place it on the plate",
+              "task_id": 5,
+              "trial_id": 5
+            },
+            {
+              "slot": 2,
+              "task_description": "pick up the black bowl on the stove and place it on the plate",
+              "task_id": 7,
+              "trial_id": 27
+            },
+            {
+              "slot": 3,
+              "task_description": "pick up the black bowl on the wooden cabinet and place it on the plate",
+              "task_id": 9,
+              "trial_id": 25
+            },
+            {
+              "slot": 4,
+              "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "task_id": 0,
+              "trial_id": 17
+            },
+            {
+              "slot": 5,
+              "task_description": "pick up the black bowl next to the ramekin and place it on the plate",
+              "task_id": 1,
+              "trial_id": 22
+            },
+            {
+              "slot": 6,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 11
+            },
+            {
+              "slot": 7,
+              "task_description": "pick up the black bowl on the wooden cabinet and place it on the plate",
+              "task_id": 9,
+              "trial_id": 24
+            }
+          ]
+        },
+        {
+          "elapsed_steps": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "images": {
+            "main_images": {
+              "batch_shape": [
+                5,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 240,
+                  "min": 2,
+                  "sha256": "8ac8d5f0469ba539bae75fa9f592fc633b8090d0ec7bb01c26bcfbeeae45f0bd",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 237,
+                  "min": 4,
+                  "sha256": "a8c4d9dd4b3f7fbb10fede369e0ed12e22744bc672b6b5d787ca556a75f1b5e4",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 241,
+                  "min": 5,
+                  "sha256": "8db56afd3dab56260045a73af527bea5e4d6e848977623dcb175b872e3f393f9",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 236,
+                  "min": 3,
+                  "sha256": "786570decf184346d7392c76af7702c31bd63e15d8fb5258fb4ca7c937460d03",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 238,
+                  "min": 5,
+                  "sha256": "cea8e10e07a2d27998ee944cddc47c9dc29be093c2cdf7bf5538d515df588839",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                }
+              ]
+            },
+            "wrist_images": {
+              "batch_shape": [
+                5,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 249,
+                  "min": 0,
+                  "sha256": "72d42534e56627068f04e9eee55baa6c95d084f4286880ba7b31512b8b762970",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 233,
+                  "min": 1,
+                  "sha256": "b5dc2bc8d29055490c220a29970fd5abbb7a2530cb3b67a43e2abb19845d3b74",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 244,
+                  "min": 0,
+                  "sha256": "292d633b14d8567a528fe47991294c8bff6c0979e323e6818bc03da074766545",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 241,
+                  "min": 1,
+                  "sha256": "656a65f0906447d29e3a76ebbf78cba1b984153c7c1edbd6fdd96e454704b584",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 246,
+                  "min": 0,
+                  "sha256": "e6d15f84a1360c3d8cc2abbf6f6e37b5a4e9d2b9859228cd36fa00c2f943d0f7",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                }
+              ]
+            }
+          },
+          "mode": "eval",
+          "native_reset_wait_steps": 15,
+          "native_resets": 1,
+          "slots": 5,
+          "tasks": [
+            {
+              "slot": 0,
+              "task_description": "pick up the black bowl next to the ramekin and place it on the plate",
+              "task_id": 1,
+              "trial_id": 0
+            },
+            {
+              "slot": 1,
+              "task_description": "pick up the black bowl on the ramekin and place it on the plate",
+              "task_id": 5,
+              "trial_id": 0
+            },
+            {
+              "slot": 2,
+              "task_description": "pick up the black bowl on the wooden cabinet and place it on the plate",
+              "task_id": 9,
+              "trial_id": 0
+            },
+            {
+              "slot": 3,
+              "task_description": "pick up the black bowl on the cookie box and place it on the plate",
+              "task_id": 3,
+              "trial_id": 1
+            },
+            {
+              "slot": 4,
+              "task_description": "pick up the black bowl on the stove and place it on the plate",
+              "task_id": 7,
+              "trial_id": 1
+            }
+          ]
+        }
+      ],
+      "eval_rounds": 0,
+      "rank": 1,
+      "train_rounds": 0,
+      "trajectory_step": 0
+    },
+    {
+      "environments": [
+        {
+          "elapsed_steps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "images": {
+            "main_images": {
+              "batch_shape": [
+                8,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 238,
+                  "min": 4,
+                  "sha256": "efa25ec897758e6f906b6e5f6770096e52d28f1887f1dd758df6aa33c1169983",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 246,
+                  "min": 5,
+                  "sha256": "42e899e966db8d071a77205120d83237ed7e5da6f5f3fbacb9cec83ccc2eb872",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "59126b12bbdc4ba73eff65d4f979e5611d08c25afeab52e01081ce9674bec725",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 237,
+                  "min": 4,
+                  "sha256": "b99d2c16d181f37dffc165758ec2b6a2ea4ef9caea0e2ff6bf149ff90f79933c",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 223,
+                  "min": 3,
+                  "sha256": "87e7ba355e765a90ab605fcfb8b1f258d4ccc51275f79e9f7b61d6f764739d6d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                },
+                {
+                  "max": 237,
+                  "min": 4,
+                  "sha256": "d9394ec5eeaed8f9c1b02884d7487f78f9014d61ed3572b604bbd74d7f988fb5",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 5
+                },
+                {
+                  "max": 242,
+                  "min": 5,
+                  "sha256": "318f9fdd3be651a1c9eed6295ab2146b7f21526992c8194c12adc953d04d4f4d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 6
+                },
+                {
+                  "max": 245,
+                  "min": 2,
+                  "sha256": "735e74e70068b661372ee6b23a17090103e4e50217738e2eb34669f9ea136c40",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 7
+                }
+              ]
+            },
+            "wrist_images": {
+              "batch_shape": [
+                8,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 242,
+                  "min": 0,
+                  "sha256": "dbac15316f8caf60863ba166898d5afd166785be2be2c8dc5b60255152eea1a5",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 246,
+                  "min": 0,
+                  "sha256": "af11dda604ccf9366d978bcf35ba0ca2501c5bebf3eb5676efd32b450dbdb05e",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 243,
+                  "min": 0,
+                  "sha256": "bdec9f5e8d4836ee0d8ae8635d515521a51cb446b37a9e31b74efc76c7d03a13",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 245,
+                  "min": 0,
+                  "sha256": "12a4cd3391ac1bb050c8672b942378b2014ace99a9f8f0d0d2ca96ce70db25de",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 247,
+                  "min": 0,
+                  "sha256": "2aef88d543339ef13c44929054e6d496cb9b57755129d9004a0535b19f4db7d1",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                },
+                {
+                  "max": 246,
+                  "min": 1,
+                  "sha256": "04e59de643c13ba497ee47d8f1138256c965be8a1fa532e100efd72bfff1fa3d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 5
+                },
+                {
+                  "max": 245,
+                  "min": 0,
+                  "sha256": "1112c7e83432d719c7fe5f4df90652a0dcec2deed2ba7bc6b156cf13aef02a35",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 6
+                },
+                {
+                  "max": 238,
+                  "min": 0,
+                  "sha256": "ee42c95ec6e35a73b6db7788dd48b3fc2d9cd8836b1ce823d7fb981b98a61b3e",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 7
+                }
+              ]
+            }
+          },
+          "mode": "train",
+          "native_reset_wait_steps": 15,
+          "native_resets": 1,
+          "slots": 8,
+          "tasks": [
+            {
+              "slot": 0,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 18
+            },
+            {
+              "slot": 1,
+              "task_description": "pick up the black bowl from table center and place it on the plate",
+              "task_id": 2,
+              "trial_id": 30
+            },
+            {
+              "slot": 2,
+              "task_description": "pick up the black bowl next to the ramekin and place it on the plate",
+              "task_id": 1,
+              "trial_id": 4
+            },
+            {
+              "slot": 3,
+              "task_description": "pick up the black bowl from table center and place it on the plate",
+              "task_id": 2,
+              "trial_id": 49
+            },
+            {
+              "slot": 4,
+              "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+              "task_id": 4,
+              "trial_id": 6
+            },
+            {
+              "slot": 5,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 7
+            },
+            {
+              "slot": 6,
+              "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+              "task_id": 4,
+              "trial_id": 25
+            },
+            {
+              "slot": 7,
+              "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "task_id": 0,
+              "trial_id": 45
+            }
+          ]
+        },
+        {
+          "elapsed_steps": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "images": {
+            "main_images": {
+              "batch_shape": [
+                5,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 245,
+                  "min": 5,
+                  "sha256": "6905ae66206d65f285bc6e074f25ce3eb138e7e5df3b6be5fee7c32a7fa94b2a",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 242,
+                  "min": 5,
+                  "sha256": "06d95d494598498f70c4596fda468d9cbee01194a340245daf9f0b3f84e5afec",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 245,
+                  "min": 5,
+                  "sha256": "a055cffbcde10884840bb40f1ce749b062e3cf7eb6d6b26246d876f123cd4020",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 222,
+                  "min": 5,
+                  "sha256": "f14d262edbc045f83c1bde9a45e94e505cca7e9af3c0fb8c00427d20ca2746d7",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "7d4599bb75b89156c348e8a854c1c5922cbe13f6ad6f31266bee8d55aa3a4a45",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                }
+              ]
+            },
+            "wrist_images": {
+              "batch_shape": [
+                5,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 241,
+                  "min": 0,
+                  "sha256": "20bac37d5203f91843b4fb9bbb7a76b9b7e5ffa12d5d6234a353a0311f83cd9d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 244,
+                  "min": 0,
+                  "sha256": "e8ea74ea8a57aa0e54e6d543a69c146e6bd53f554a3aadf1dcb41494c3626e58",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 244,
+                  "min": 0,
+                  "sha256": "de96417bbe3a2c9df9a1cc1830c768df83eae9cca0885add063cb0555479d69d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 249,
+                  "min": 0,
+                  "sha256": "73ba9ea2ff58e0019c7e3613714153beb38ba79ab0391ce06313bfd608eadf30",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 244,
+                  "min": 0,
+                  "sha256": "04119ef9daae1b268d163644b3f2ac4f77bb20871b5fca85a4b260cfe22a0a82",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                }
+              ]
+            }
+          },
+          "mode": "eval",
+          "native_reset_wait_steps": 15,
+          "native_resets": 1,
+          "slots": 5,
+          "tasks": [
+            {
+              "slot": 0,
+              "task_description": "pick up the black bowl from table center and place it on the plate",
+              "task_id": 2,
+              "trial_id": 0
+            },
+            {
+              "slot": 1,
+              "task_description": "pick up the black bowl next to the cookie box and place it on the plate",
+              "task_id": 6,
+              "trial_id": 0
+            },
+            {
+              "slot": 2,
+              "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "task_id": 0,
+              "trial_id": 1
+            },
+            {
+              "slot": 3,
+              "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+              "task_id": 4,
+              "trial_id": 1
+            },
+            {
+              "slot": 4,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 1
+            }
+          ]
+        }
+      ],
+      "eval_rounds": 0,
+      "rank": 2,
+      "train_rounds": 0,
+      "trajectory_step": 0
+    },
+    {
+      "environments": [
+        {
+          "elapsed_steps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "images": {
+            "main_images": {
+              "batch_shape": [
+                8,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "17e76367ca337ba1dce2f8f777f3e0a3bda66b6a6001e71475d366d02efb9b49",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 237,
+                  "min": 4,
+                  "sha256": "15cafcc276b4aa485c0aab0b06f7e9f8e53c6a39c75dc8f6b32d3175ae465481",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 238,
+                  "min": 5,
+                  "sha256": "8c5e0da715a6d11823503ff91b02350d74a1eb0312a3d795692efac013bb0042",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 245,
+                  "min": 5,
+                  "sha256": "be53f652dd87f73285c91c805b9a4bbee37c7d30590fc7b48fe0561e470fef1b",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 239,
+                  "min": 4,
+                  "sha256": "5a9c39e33731add807ecc829af2c608fe3c483cd9421cdb71d5e9df3de48c55a",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "7a47b4b4dee1e3cd55a6eb01a0f11852de04a6d903470a3fbd93403e7de8c6a8",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 5
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "a35a1e6b95fb8e3711a43f259baf9836f10b28828dcbfba5c48d46a83980ba0d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 6
+                },
+                {
+                  "max": 238,
+                  "min": 3,
+                  "sha256": "f1994ef721b321440f588df6269f4491cddcc561857f19d9408216f2dd0d4a0b",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 7
+                }
+              ]
+            },
+            "wrist_images": {
+              "batch_shape": [
+                8,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 242,
+                  "min": 0,
+                  "sha256": "acabb20b7ee9bbedecc1726b072dc13c5de1dbd5e2a9342b5a4fcccd44df1327",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 246,
+                  "min": 0,
+                  "sha256": "e39e1bd5f12afbb3c0b33c01b586131d821e7e181b4faaee9862f27d8be239e9",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 246,
+                  "min": 0,
+                  "sha256": "02eee21a401689b13a7897c377909e5c832ebe982dd6de191864387d0f841980",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 249,
+                  "min": 0,
+                  "sha256": "17932d7a48122b68d6bade4463bc3fc1530888dd758e6a8c5768348598a76d97",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 245,
+                  "min": 1,
+                  "sha256": "46132f1b18ede7641cc53fc4cf58df38f4d831604372ede990be51868a573ab6",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                },
+                {
+                  "max": 243,
+                  "min": 0,
+                  "sha256": "184731606edffd35fc4e9acbe6ea734a1cacd2f4c95ac54c474eeab350406d63",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 5
+                },
+                {
+                  "max": 251,
+                  "min": 0,
+                  "sha256": "574000aa653e12ab6cadb6a588ce0b975555d2529d991426c072a5a779be7245",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 6
+                },
+                {
+                  "max": 225,
+                  "min": 1,
+                  "sha256": "5519f0ecb39504ab46c924889629fb5dc6e3e5f7205fc82a32aeada7be0ad1e1",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 7
+                }
+              ]
+            }
+          },
+          "mode": "train",
+          "native_reset_wait_steps": 15,
+          "native_resets": 1,
+          "slots": 8,
+          "tasks": [
+            {
+              "slot": 0,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 5
+            },
+            {
+              "slot": 1,
+              "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "task_id": 0,
+              "trial_id": 42
+            },
+            {
+              "slot": 2,
+              "task_description": "pick up the black bowl next to the ramekin and place it on the plate",
+              "task_id": 1,
+              "trial_id": 39
+            },
+            {
+              "slot": 3,
+              "task_description": "pick up the black bowl from table center and place it on the plate",
+              "task_id": 2,
+              "trial_id": 18
+            },
+            {
+              "slot": 4,
+              "task_description": "pick up the black bowl next to the ramekin and place it on the plate",
+              "task_id": 1,
+              "trial_id": 40
+            },
+            {
+              "slot": 5,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 0
+            },
+            {
+              "slot": 6,
+              "task_description": "pick up the black bowl next to the plate and place it on the plate",
+              "task_id": 8,
+              "trial_id": 34
+            },
+            {
+              "slot": 7,
+              "task_description": "pick up the black bowl on the ramekin and place it on the plate",
+              "task_id": 5,
+              "trial_id": 41
+            }
+          ]
+        },
+        {
+          "elapsed_steps": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "images": {
+            "main_images": {
+              "batch_shape": [
+                5,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 245,
+                  "min": 5,
+                  "sha256": "03762631cdaa62e482d26e5836d16c596068e0b05eccc49073f9f1d855c34741",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 237,
+                  "min": 2,
+                  "sha256": "d35830300958716e64553ce99af35303d60d8335a9a8ad521c713e1f69fed125",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 238,
+                  "min": 4,
+                  "sha256": "d073d59256f8452647229f5ab9763ffed579ec78443772d11aae9362eaca1272",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 237,
+                  "min": 5,
+                  "sha256": "e521cc3fec3899185c8c885bddca1ca019b065edbf7b4e8d3692eaca9f36953d",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 242,
+                  "min": 5,
+                  "sha256": "35f8fd9083d14a9bdee0f56a11debf391d9bebc23098ddd4549a8a5f034845dd",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                }
+              ]
+            },
+            "wrist_images": {
+              "batch_shape": [
+                5,
+                256,
+                256,
+                3
+              ],
+              "dtype": "uint8",
+              "slots": [
+                {
+                  "max": 238,
+                  "min": 1,
+                  "sha256": "b1f098449d7300ea484a355bc094ac95f99d81d16ac42fea863d905ba7535318",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 0
+                },
+                {
+                  "max": 247,
+                  "min": 0,
+                  "sha256": "259507d5921933bb0642ffc35726254d73be04964e12041d0e0e1e613ef81ad0",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 1
+                },
+                {
+                  "max": 251,
+                  "min": 0,
+                  "sha256": "9a192ee57af80b9c2f759d78cd4c14fcc3ea509a78062ec88a5e2782bd38a41f",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 2
+                },
+                {
+                  "max": 228,
+                  "min": 0,
+                  "sha256": "c990238cf30553d05bd2ab9f18f314b55ed9caefbfa76b3ca92451b753176d6b",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 3
+                },
+                {
+                  "max": 247,
+                  "min": 0,
+                  "sha256": "ded0e11680fa6cdc23e177312eb0e59759732ca806ec8e3dd74c8aed445c4f7a",
+                  "shape": [
+                    256,
+                    256,
+                    3
+                  ],
+                  "slot": 4
+                }
+              ]
+            }
+          },
+          "mode": "eval",
+          "native_reset_wait_steps": 15,
+          "native_resets": 1,
+          "slots": 5,
+          "tasks": [
+            {
+              "slot": 0,
+              "task_description": "pick up the black bowl on the cookie box and place it on the plate",
+              "task_id": 3,
+              "trial_id": 0
+            },
+            {
+              "slot": 1,
+              "task_description": "pick up the black bowl on the stove and place it on the plate",
+              "task_id": 7,
+              "trial_id": 0
+            },
+            {
+              "slot": 2,
+              "task_description": "pick up the black bowl next to the ramekin and place it on the plate",
+              "task_id": 1,
+              "trial_id": 1
+            },
+            {
+              "slot": 3,
+              "task_description": "pick up the black bowl on the ramekin and place it on the plate",
+              "task_id": 5,
+              "trial_id": 1
+            },
+            {
+              "slot": 4,
+              "task_description": "pick up the black bowl on the wooden cabinet and place it on the plate",
+              "task_id": 9,
+              "trial_id": 1
+            }
+          ]
+        }
+      ],
+      "eval_rounds": 0,
+      "rank": 3,
+      "train_rounds": 0,
+      "trajectory_step": 0
+    }
+  ],
+  "rollout_control_steps": 0,
+  "train_slots_per_rank": 8,
+  "trained_episodes": 0
+}

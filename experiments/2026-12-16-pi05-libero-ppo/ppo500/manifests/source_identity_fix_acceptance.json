@@ -1,0 +1,119 @@
+{
+  "all_24_source_permutations_pass_new_driver_and_independent_verifier": true,
+  "approved_plan": "/home/qyy569872/.qoder/plans/iron-cliff-egret.md",
+  "changed_private_sources": {
+    "guard_runner.py": {
+      "after_sha256": "3163692fcdb02df744ff7a0e0e6fcb34d4dd925e0902de3017cfacfd6f7346ea",
+      "before_copy": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_source_identity_guard_runner.py",
+      "before_sha256": "42212da102250ad169e60a47bc500837c594bb64f3bc9891202a6388b0aa13a5"
+    },
+    "test_guard_runner.py": {
+      "after_sha256": "3c16223182711b14f6a20cd5c039a2f556af97b097531b025bb532e2f47a5514",
+      "before_copy": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_source_identity_test_guard_runner.py",
+      "before_sha256": "22ad7a9ad9947ec4eef9cb3186ba3c5fbb259c874b250af29bc0cf07f4ec8b77"
+    },
+    "test_train_env_guard.py": {
+      "after_sha256": "3bcc81ff822a9c8c5b05e19f17c90dc1493293ed76e383cdb879cc277d3bc5cd",
+      "before_copy": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_source_identity_test_train_env_guard.py",
+      "before_sha256": "ad75b67b8172086c31f5fa4ea9967ea65b7dd9cbc03ffdcd62cc947985a034c6"
+    },
+    "test_verify_run.py": {
+      "after_sha256": "878be1960d0c9ffa33d94cb8647491269119b0f1356766b01ca2f549b52e2886",
+      "before_copy": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_source_identity_test_verify_run.py",
+      "before_sha256": "c6b799225c98923450a06a57b675ee1cb7da45cf47b1c34f283f0b312e3f8437"
+    },
+    "test_worker_guard.py": {
+      "after_sha256": "e1da36cae2cf8fe17a7fc7a04f82bc9cb1c46d44b6041742d3408504bae9b4e3",
+      "before_copy": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_source_identity_test_worker_guard.py",
+      "before_sha256": "36ea4344d14dfc8b6573752b7faada36623655457a33a11d003f41b84196d457"
+    },
+    "train_env_guard.py": {
+      "after_sha256": "86e31ef17fa2fb37b7f83dc6b83e34d66c2e95af2dec98efea2bc54b4cd7e259",
+      "before_copy": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_source_identity_train_env_guard.py",
+      "before_sha256": "6498fd6251791b01b4a98e230b8c0b99ff816eb95847c296f8d780dee7692b77"
+    },
+    "verify_run.py": {
+      "after_sha256": "67b01dd023525bb1ada46819052a9353ff5e9b9d3bf27a23548143d5d9940222",
+      "before_copy": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_source_identity_verify_run.py",
+      "before_sha256": "11c97cdeb3685c9dccdc2a4ed155e5fb93ea3da7647a4f123ef103b01173eb5e"
+    },
+    "worker_guard.py": {
+      "after_sha256": "07e79454cff8beff73dd35d881fa6abb4bb0949b3efa8ca047d634df55b3a009",
+      "before_copy": "/tmp/rlinf-phyai-ppo500-vKiTl1JJ/before_source_identity_worker_guard.py",
+      "before_sha256": "e22ee594742c59558c051685ecfa3ad90fcb6bb38483e82d3ae0936dc1a358de"
+    }
+  },
+  "diagnosis": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/manifests/formal02_routing_diagnosis.json",
+  "event_protocol": {
+    "bounded_reader_limit": 2048,
+    "extra_or_missing_events_rejected": true,
+    "full_run_expected_events": 2028,
+    "training_collected_before_validation": true
+  },
+  "failure_evidence": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/manifests/formal02_failure_evidence.json",
+  "formal_resume_requires_separate_user_confirmation": true,
+  "limitations": "CPU contracts use fixed-source AST functions with simulator/channel/optimizer boundaries. No real MuJoCo sampling, distributed GPU update, checkpoint or periodic evaluation was executed after this fix. Complete online acceptance remains pending.",
+  "native_AST_transport_test_first_lengths": [
+    1,
+    21,
+    11,
+    31
+  ],
+  "native_AST_transport_test_source_order": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "native_dispatch_permutations_reproduced_before_fix": 24,
+  "original_093_artifacts_preserved": true,
+  "real_completed_updates": 0,
+  "real_training_or_sampling_restarted": false,
+  "recorded_at": "2026-12-14T09:59:56.778704+00:00",
+  "required_metadata": {
+    "rank": "[48,8,1] int64",
+    "slot": "[48,8,1] int64",
+    "step": "[48,8,1] int64"
+  },
+  "retained_gates": [
+    "four actors with eight trajectories each",
+    "four unique environment source ranks",
+    "eight unique ordered slots per source",
+    "exact first-done lengths and flags",
+    "zero optimizer before durable summaries and validation",
+    "at most one optimizer completion per rank per update"
+  ],
+  "status": "private_source_identity_fix_CPU_contracts_passed",
+  "test_log": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/logs/096_source_identity_native_transport_cpu_contracts.log",
+  "test_log_sha256": "40ea7e882105ade4bbd9b964a3a31cd73bb0b38d08e4edac60c1653ddb8e4c65",
+  "test_status": {
+    "command": [
+      "env",
+      "LD_LIBRARY_PATH=/home/qyy569872/.conda/envs/notebook-dev/lib",
+      "CUDA_VISIBLE_DEVICES=",
+      "PYTHONDONTWRITEBYTECODE=1",
+      "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/bin/python",
+      "-I",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1",
+      "-p",
+      "test_*.py"
+    ],
+    "ended": "2026-12-14T09:55:34.831650+00:00",
+    "exit_code": 0,
+    "pid": 235245,
+    "started": "2026-12-14T09:55:08.988712+00:00"
+  },
+  "tests": 338,
+  "unmodified_launch_and_training_config": {
+    "eval_guard.py": "752dc82510b40ffccbfa6d7296ca6e99cecba59f3d38e640c4927c91f7c6362e",
+    "launch.sh": "db642694901aa022df0cd1d3079e8f2ed9768e73f991bdeb6b8ad2a9d2bc5001",
+    "ppo500_overrides.yaml": "7367dffc978ee1fd43fab8262a5629d9059f9502b0c3c2758e9d52e361e0ee20",
+    "train_500.py": "36715eb229bfd4755797e3b9501ca029e3b14660ca9d4c2744a8bca9136dc6e6"
+  },
+  "valid_permutations_rejected_before_fix": 23
+}

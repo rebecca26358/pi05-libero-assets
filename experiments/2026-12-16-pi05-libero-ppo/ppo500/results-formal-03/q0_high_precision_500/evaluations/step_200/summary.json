@@ -1,0 +1,93 @@
+{
+  "overall": {
+    "episodes": 200,
+    "once_but_end_failed": 32,
+    "success_end": 0.615,
+    "success_end_count": 123,
+    "success_once": 0.775,
+    "success_once_count": 155
+  },
+  "per_task": {
+    "0": {
+      "episodes": 20,
+      "once_but_end_failed": 0,
+      "success_end": 1.0,
+      "success_end_count": 20,
+      "success_once": 1.0,
+      "success_once_count": 20
+    },
+    "1": {
+      "episodes": 20,
+      "once_but_end_failed": 1,
+      "success_end": 0.55,
+      "success_end_count": 11,
+      "success_once": 0.6,
+      "success_once_count": 12
+    },
+    "2": {
+      "episodes": 20,
+      "once_but_end_failed": 19,
+      "success_end": 0.0,
+      "success_end_count": 0,
+      "success_once": 0.95,
+      "success_once_count": 19
+    },
+    "3": {
+      "episodes": 20,
+      "once_but_end_failed": 1,
+      "success_end": 0.85,
+      "success_end_count": 17,
+      "success_once": 0.9,
+      "success_once_count": 18
+    },
+    "4": {
+      "episodes": 20,
+      "once_but_end_failed": 9,
+      "success_end": 0.3,
+      "success_end_count": 6,
+      "success_once": 0.75,
+      "success_once_count": 15
+    },
+    "5": {
+      "episodes": 20,
+      "once_but_end_failed": 2,
+      "success_end": 0.3,
+      "success_end_count": 6,
+      "success_once": 0.4,
+      "success_once_count": 8
+    },
+    "6": {
+      "episodes": 20,
+      "once_but_end_failed": 0,
+      "success_end": 1.0,
+      "success_end_count": 20,
+      "success_once": 1.0,
+      "success_once_count": 20
+    },
+    "7": {
+      "episodes": 20,
+      "once_but_end_failed": 0,
+      "success_end": 1.0,
+      "success_end_count": 20,
+      "success_once": 1.0,
+      "success_once_count": 20
+    },
+    "8": {
+      "episodes": 20,
+      "once_but_end_failed": 0,
+      "success_end": 1.0,
+      "success_end_count": 20,
+      "success_once": 1.0,
+      "success_once_count": 20
+    },
+    "9": {
+      "episodes": 20,
+      "once_but_end_failed": 0,
+      "success_end": 0.15,
+      "success_end_count": 3,
+      "success_once": 0.15,
+      "success_once_count": 3
+    }
+  },
+  "weight_step": 200
+}

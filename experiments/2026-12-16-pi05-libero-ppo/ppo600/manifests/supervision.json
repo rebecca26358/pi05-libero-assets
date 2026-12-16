@@ -1,0 +1,19 @@
+{
+  "experiment": "resume500_high_precision_600",
+  "main_log": "logs/020_continuation.log",
+  "main_status": "logs/020_continuation.log.status.json",
+  "main_background_task": "ba782qo7i",
+  "event_monitor_task": "b3e8wdr6v",
+  "hourly_cron_id": "1549ac44",
+  "cpu_contract_log": "logs/008_all_latest_cpu.log",
+  "cpu_contract_tests_passed": 361,
+  "four_rank_cpu_dcp_log": "logs/006_dcp_layout_four_rank.log",
+  "launch_resource_gate": "manifests/startup_gate_01/summary.json",
+  "environment_probe": "environment-preflight-02/native_environment_reset_render_evidence.json",
+  "resume_source": "manifests/resume_source.json",
+  "source_completed_updates": 500,
+  "new_update_range": [501, 600],
+  "save_then_evaluate_steps": [550, 600],
+  "evaluation_episodes_per_boundary": 200,
+  "policy": "Require native four-rank GPU restoration validation before update 501; do not automatically restart; preserve all source checkpoints and failure evidence; cancel this experiment's monitoring after success or failure."
+}

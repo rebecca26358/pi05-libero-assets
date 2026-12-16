@@ -8,7 +8,28 @@
 | OpenPI tokenizer | `gs://big_vision/paligemma_tokenizer.model` | 原始 SentencePiece 文件，4,264,023 字节 |
 | LIBERO 仿真资产 | `RLinf/LIBERO-assets`，revision `3ba78404b48e8c70fa4ac9782d5aac8e5b46d55f` | 完整 586 文件快照，含 XML、网格和纹理 |
 
-模型名称末尾为 **SFT**。这里保存的是官方初始化 Q0，不是本项目的 PPO checkpoint 或 Qwarm，也不包含 teacher 轨迹。
+模型名称末尾为 **SFT**。上述固定资产保存的是官方初始化 Q0，不是本项目的 PPO checkpoint 或 Qwarm，也不包含 teacher 轨迹。训练后的检查点另按下面的实验归档发布，不替换原始 Q0。
+
+## 实验结果与重要检查点归档
+
+实验归档统一保存在 `experiments/rlinf-phyai-ppo` 分支：每次实验结束后新增独立日期目录，提交总结、逐任务评估、loss图表和验证清单；重要检查点按实验独立创建Release，以1 GiB分片保存完整文件，不把大型权重提交进Git历史。只有分片上传及远端校验全部通过后才发布Release，不将中断实验写成训练成功。
+
+| 实验 | 总结 | 归档检查点 | 固定评估结果 |
+| --- | --- | --- | --- |
+| 2026-12-16 π0.5 LIBERO在线PPO | [完整总结](experiments/2026-12-16-pi05-libero-ppo/ppo600/experiment_summary.md)、[500步详细报告](experiments/2026-12-16-pi05-libero-ppo/ppo500/experiment_500.md) | 400步；Release tag：`experiment-20261216-pi05-ppo400-v1`；[文件与分片清单](experiments/2026-12-16-pi05-libero-ppo/ASSET_MANIFEST.json) | success_once 176/200（88.0%）；success_end 143/200（71.5%） |
+
+本次实际停止在564步，最新完整本地检查点为550步；本次选择400步作为归档模型，因为它在已评估检查点中综合最好。564步没有完整检查点，600步未执行。400步的once与500步并列最高，end与550步并列最高；不代表统计显著或无偏泛化保证。
+
+下载并逐文件校验400步完整检查点（为分片缓存和解包结果至少预留32 GiB）：
+
+```bash
+gh repo clone rebecca26358/pi05-libero-assets -- --branch experiments/rlinf-phyai-ppo
+cd pi05-libero-assets
+python3 fetch_assets.py --manifest-dir experiments/2026-12-16-pi05-libero-ppo --only checkpoint400 --dest /mnt/user-ssd/checkpoint-archive
+python3 fetch_assets.py --manifest-dir experiments/2026-12-16-pi05-libero-ppo --only checkpoint400 --dest /mnt/user-ssd/checkpoint-archive --verify-only
+```
+
+安装结果为 `checkpoint-archive/checkpoints/global_step_400/actor/`，包含四rank DCP、metadata和full_weights。DCP含模型、优化器、scheduler及四actor rank RNG；不含环境私有RNG或模拟器状态，不能保证与不中断训练逐比特一致。这里只恢复文件，不执行训练；完整恢复还需要固定版本RLinf、对应训练配置和原始Q0配套资产。PyTorch检查点仅应在信任本发布来源时加载。
 
 ## 在新机继续实验
 

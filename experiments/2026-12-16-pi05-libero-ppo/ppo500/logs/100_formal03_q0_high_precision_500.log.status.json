@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-14T12:14:51.363916+00:00",
+  "ended": "2026-12-15T08:58:57.028686+00:00",
+  "exit_code": 0,
+  "command": [
+    "/bin/bash",
+    "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/launch.sh"
+  ],
+  "pid": 295998
+}

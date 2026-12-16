@@ -148,15 +148,20 @@ def install_group(key, dest, cache, manifest, bundles, downloader=download_part)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--dest', required=True, type=Path, help='Asset root on a disk with at least 18 GiB free')
-    parser.add_argument('--only', nargs='+', choices=['model', 'tokenizer', 'libero'], default=['model', 'tokenizer', 'libero'])
+    parser.add_argument('--dest', required=True, type=Path, help='Asset root with enough space for the download cache and restored files')
+    parser.add_argument('--manifest-dir', type=Path, default=REPO_DIR, help='Directory containing ASSET_MANIFEST.json and BUNDLE_MANIFEST.json')
+    parser.add_argument('--only', nargs='+', help='Asset groups from the selected manifest; defaults to all groups')
     parser.add_argument('--cache', type=Path, help='Release download cache; defaults to DEST/.release-cache')
     parser.add_argument('--verify-only', action='store_true')
     args = parser.parse_args()
-    manifest = json.loads((REPO_DIR / 'ASSET_MANIFEST.json').read_text())
-    bundles = json.loads((REPO_DIR / 'BUNDLE_MANIFEST.json').read_text())
+    manifest = json.loads((args.manifest_dir / 'ASSET_MANIFEST.json').read_text())
+    bundles = json.loads((args.manifest_dir / 'BUNDLE_MANIFEST.json').read_text())
+    selected = args.only if args.only is not None else list(manifest['assets'])
+    unknown = set(selected) - set(manifest['assets'])
+    if unknown:
+        parser.error('Unknown asset groups: ' + ', '.join(sorted(unknown)))
     result = {}
-    for key in args.only:
+    for key in selected:
         if args.verify_only:
             result[key] = {**verify_group(args.dest, manifest['assets'][key]), 'status': 'verified'}
         else:

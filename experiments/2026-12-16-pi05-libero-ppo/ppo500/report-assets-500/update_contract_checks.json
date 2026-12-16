@@ -1,0 +1,8 @@
+{
+  "updates_checked": 500,
+  "trajectory_total": 16000,
+  "per_update_four_rank_pre_and_post_equal_one": true,
+  "four_rank_completed_attempts_Adam198_and_scheduler_equal_completed_every_update": true,
+  "unique_source_permutations_observed": 24,
+  "scope": "Read-only persisted ledger cross-check; no replay of optimizer calls."
+}

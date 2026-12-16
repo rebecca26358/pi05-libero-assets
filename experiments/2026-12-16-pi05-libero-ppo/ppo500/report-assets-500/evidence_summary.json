@@ -1,0 +1,1431 @@
+{
+  "startup": {
+    "protocol": "GuardRunner only: Q0 eval200; 500 updates; every100 full save then eval200",
+    "checkpoint_budget": {
+      "aggregate_key_utf8_bytes": 442407,
+      "assumptions": "Reviewed native DCP MetadataIndex deduplication and rank0 full export; successful compact clones/CPU copies; admitted model/AdamW/scheduler metadata layout remains within caps through Q500; measured ZIP/DCP envelope plus filesystem allocation fits 64KiB per entry. Bounded file allowance, not a strict memory peak proof.",
+      "checkpoint_bytes_C": 17205512936,
+      "filesystem_allocation_bytes": 4096,
+      "formula": "C_safe = M_D + M_F + O_max + 1 GiB (no four-rank payload multiplier)",
+      "full_weights_clone_payload_bytes_M_F": 6957327204,
+      "legacy_M_T_basis": "M: deduplicated registered parameter/buffer payload; T: unique trainable parameter numel. Neither determines alias or optimizer storage bytes.",
+      "model_alias_payload_bytes_M_D": 6957327204,
+      "model_tensor_bytes_M": 6957327204,
+      "optimizer_bytes_O_max": 2217116704,
+      "optimizer_bytes_basis": "sum(max(payload, backing storage)) per initialized state tensor per trainable alias",
+      "rng_pickle_bytes_per_rank": [
+        12185,
+        12155,
+        12145,
+        12109
+      ],
+      "scheduler_pickle_bytes": 177,
+      "serialization_allowance_formula": "64KiB*(tensor_entries+metadata_entries+parameter_keys+2*modules+16) + 2*key_UTF8 + 2*tensor_module_JSON + optimizer_group_pickle + 1MiB scheduler + 4*1MiB RNG",
+      "serialization_allowance_required_bytes": 272669249,
+      "serialization_margin_bytes": 1073741824,
+      "serialization_probe": {
+        "dcp_entry_pickle_max_bytes": 836,
+        "zip64_growth_bytes": 1024,
+        "zip_empty_tensor_bytes": 1833
+      },
+      "serialization_units": 4049,
+      "serialized_tensor_entries": 1944,
+      "tensor_module_metadata_bytes": 583952,
+      "trainable_parameter_numel_T": 432853025
+    },
+    "actor_model": {
+      "devices": [
+        "cuda:0"
+      ],
+      "dtype_distribution": {
+        "buffer": {},
+        "parameter": {
+          "torch.bfloat16": {
+            "nbytes": 6467426528,
+            "numel": 3233713264,
+            "tensors": 545
+          },
+          "torch.float32": {
+            "nbytes": 489900676,
+            "numel": 122475169,
+            "tensors": 130
+          }
+        }
+      },
+      "parameter_summary": {
+        "nbytes": 6957327204,
+        "numel": 3356188433,
+        "tensors": 675
+      },
+      "trainable_parameter_summary": {
+        "nbytes": 1108557956,
+        "numel": 432853025,
+        "tensors": 198
+      },
+      "type": "torch.distributed.fsdp.fully_sharded_data_parallel.FullyShardedDataParallel"
+    },
+    "actor_q0_optimizer_states": [
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "0": 198
+          },
+          "max": 0,
+          "min": 0,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 0,
+        "completed": 0,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 0,
+        "pre_calls": 0,
+        "rank": 0,
+        "running": false,
+        "scheduler_last_epoch": 0,
+        "step": null,
+        "training_attempts": 0
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "0": 198
+          },
+          "max": 0,
+          "min": 0,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 0,
+        "completed": 0,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 0,
+        "pre_calls": 0,
+        "rank": 1,
+        "running": false,
+        "scheduler_last_epoch": 0,
+        "step": null,
+        "training_attempts": 0
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "0": 198
+          },
+          "max": 0,
+          "min": 0,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 0,
+        "completed": 0,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 0,
+        "pre_calls": 0,
+        "rank": 2,
+        "running": false,
+        "scheduler_last_epoch": 0,
+        "step": null,
+        "training_attempts": 0
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "0": 198
+          },
+          "max": 0,
+          "min": 0,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 0,
+        "completed": 0,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 0,
+        "pre_calls": 0,
+        "rank": 3,
+        "running": false,
+        "scheduler_last_epoch": 0,
+        "step": null,
+        "training_attempts": 0
+      }
+    ],
+    "rollout_runtime": {
+      "capture_rollout": false,
+      "engine_type": "phyai.engine.Engine",
+      "entry_type": "phyai.models.pi05.main_pi05.PI05Entry",
+      "expert_capture_rollout": false,
+      "kernel_fallback": "error",
+      "runner_use_cuda_graph": {
+        "expert_runner": false,
+        "llm_runner": false,
+        "vision_runner": false
+      },
+      "runtime_use_cuda_graph": false
+    },
+    "rollout_dtypes": {
+      "model": {
+        "buffer": {
+          "torch.float32": {
+            "nbytes": 11103236,
+            "numel": 2775809,
+            "tensors": 5
+          }
+        },
+        "parameter": {
+          "torch.bfloat16": {
+            "nbytes": 6706614304,
+            "numel": 3353307152,
+            "tensors": 485
+          },
+          "torch.float32": {
+            "nbytes": 11525124,
+            "numel": 2881281,
+            "tensors": 118
+          }
+        }
+      }
+    },
+    "gpu_mapping": [
+      {
+        "logical_index": 0,
+        "name": "NVIDIA A100-SXM4-80GB",
+        "total_memory": 85094825984,
+        "uuid": "36e2e126-09f9-8022-7aa4-64e25795f514",
+        "visible_device_token": "0"
+      }
+    ]
+  },
+  "main_status": {
+    "started": "2026-12-14T12:14:51.363916+00:00",
+    "ended": "2026-12-15T08:58:57.028686+00:00",
+    "exit_code": 0,
+    "command": [
+      "/bin/bash",
+      "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/launch.sh"
+    ],
+    "pid": 295998
+  },
+  "main_duration_seconds": 74645.66477,
+  "events": {
+    "counts": {
+      "weight_sync": 505,
+      "evaluation_started": 6,
+      "evaluation_completed": 6,
+      "training_collected": 500,
+      "optimizer_returned": 500,
+      "update_completed": 500,
+      "checkpoint_started": 5,
+      "checkpoint_completed": 5,
+      "training_completed": 1
+    },
+    "boundary_sequence": [
+      {
+        "line": 2,
+        "completed_updates": 0,
+        "kind": "evaluation_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/evaluations/step_0"
+      },
+      {
+        "line": 3,
+        "completed_updates": 0,
+        "kind": "evaluation_completed"
+      },
+      {
+        "line": 403,
+        "completed_updates": 100,
+        "kind": "checkpoint_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_100/actor"
+      },
+      {
+        "line": 404,
+        "bytes": 16134628948,
+        "completed_updates": 100,
+        "kind": "checkpoint_completed",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_100/actor"
+      },
+      {
+        "line": 406,
+        "completed_updates": 100,
+        "kind": "evaluation_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/evaluations/step_100"
+      },
+      {
+        "line": 407,
+        "completed_updates": 100,
+        "kind": "evaluation_completed"
+      },
+      {
+        "line": 808,
+        "completed_updates": 200,
+        "kind": "checkpoint_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_200/actor"
+      },
+      {
+        "line": 809,
+        "bytes": 16134628948,
+        "completed_updates": 200,
+        "kind": "checkpoint_completed",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_200/actor"
+      },
+      {
+        "line": 811,
+        "completed_updates": 200,
+        "kind": "evaluation_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/evaluations/step_200"
+      },
+      {
+        "line": 812,
+        "completed_updates": 200,
+        "kind": "evaluation_completed"
+      },
+      {
+        "line": 1213,
+        "completed_updates": 300,
+        "kind": "checkpoint_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_300/actor"
+      },
+      {
+        "line": 1214,
+        "bytes": 16134628948,
+        "completed_updates": 300,
+        "kind": "checkpoint_completed",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_300/actor"
+      },
+      {
+        "line": 1216,
+        "completed_updates": 300,
+        "kind": "evaluation_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/evaluations/step_300"
+      },
+      {
+        "line": 1217,
+        "completed_updates": 300,
+        "kind": "evaluation_completed"
+      },
+      {
+        "line": 1618,
+        "completed_updates": 400,
+        "kind": "checkpoint_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_400/actor"
+      },
+      {
+        "line": 1619,
+        "bytes": 16134628948,
+        "completed_updates": 400,
+        "kind": "checkpoint_completed",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_400/actor"
+      },
+      {
+        "line": 1621,
+        "completed_updates": 400,
+        "kind": "evaluation_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/evaluations/step_400"
+      },
+      {
+        "line": 1622,
+        "completed_updates": 400,
+        "kind": "evaluation_completed"
+      },
+      {
+        "line": 2023,
+        "completed_updates": 500,
+        "kind": "checkpoint_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_500/actor"
+      },
+      {
+        "line": 2024,
+        "bytes": 16134628948,
+        "completed_updates": 500,
+        "kind": "checkpoint_completed",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/checkpoints/global_step_500/actor"
+      },
+      {
+        "line": 2026,
+        "completed_updates": 500,
+        "kind": "evaluation_started",
+        "path": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500/evaluations/step_500"
+      },
+      {
+        "line": 2027,
+        "completed_updates": 500,
+        "kind": "evaluation_completed"
+      },
+      {
+        "line": 2028,
+        "both": 8,
+        "completed_updates": 500,
+        "kind": "training_completed",
+        "terminated": 11245,
+        "trajectories": 16000,
+        "truncated": 4747
+      }
+    ],
+    "sha256": "76ab0dc024457e200c2be7ef1e6b8e089c2be0fe0f9a628b40f6aba700950481",
+    "timestamps_in_boundary_events": false
+  },
+  "resource_samples": {
+    "count": 8589,
+    "bad": 0,
+    "gpu_sampled_max_bytes": {
+      "0": 47322038272,
+      "1": 46506115072,
+      "2": 46506442752,
+      "3": 46204583936
+    },
+    "gpu_min_free_fraction": {
+      "0": 0.4490989685058594,
+      "1": 0.45859756469726565,
+      "2": 0.45859375,
+      "3": 0.46210784912109376
+    },
+    "cgroup_max_usage_bytes": 201115856896,
+    "cgroup_max_usage_fraction": 0.39958130696614585,
+    "cgroup_max_working_set_bytes": 197825196032,
+    "cgroup_max_working_set_fraction": 0.39304335123697914,
+    "output_min_available_bytes": 80788262912,
+    "shm_min_available_bytes": 503036497920,
+    "max_budget_required_bytes": 113970495856,
+    "source_counts": {
+      "check": 1523,
+      "thread": 7066
+    },
+    "sampling_modes": {
+      "snapshot_not_peak": 8589
+    },
+    "first_timestamp_unix": 1797250492.1723628,
+    "last_timestamp_unix": 1797325120.1821117,
+    "paths": [
+      "results-formal-03/q0_high_precision_500/startup_resources/resource_samples.jsonl",
+      "results-formal-03/q0_high_precision_500/resource_samples.jsonl"
+    ]
+  },
+  "checkpoints": [
+    {
+      "step": 100,
+      "bytes": 16134628948,
+      "dcp_bytes": 9177080914,
+      "full_weights_bytes": 6957548034,
+      "files": [
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_100/actor/dcp_checkpoint/.metadata",
+          "bytes": 530529,
+          "sha256": "5ae3266901e1c41203f547a91043e18f820eebd1254faa33f3e2e957ea993a2e"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_100/actor/dcp_checkpoint/__0_0.distcp",
+          "bytes": 2291913757,
+          "sha256": "130967052c9d214133d600a8fe0e1804edc82977785c13cdf3d6f017b4c31379"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_100/actor/dcp_checkpoint/__1_0.distcp",
+          "bytes": 2296344005,
+          "sha256": "f5414006cf1266933f2235a7da992bf10e0ac8db1d530198bb903bb64f227122"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_100/actor/dcp_checkpoint/__2_0.distcp",
+          "bytes": 2296353682,
+          "sha256": "f274325508872bf7e2d71913eb949e22707f88ffc6d9d1cccc6bd7913808c984"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_100/actor/dcp_checkpoint/__3_0.distcp",
+          "bytes": 2291938941,
+          "sha256": "3c7acd9d3f742a5c1f046498dff91c8d15ccab535e495d9b246a51f6cc0a83b9"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_100/actor/model_state_dict/full_weights.pt",
+          "bytes": 6957548034,
+          "sha256": "7e1297663b174c2eec5f345d4e7262682795c6c1dadb580ad7db1992d43cf05b"
+        }
+      ]
+    },
+    {
+      "step": 200,
+      "bytes": 16134628948,
+      "dcp_bytes": 9177080914,
+      "full_weights_bytes": 6957548034,
+      "files": [
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_200/actor/dcp_checkpoint/.metadata",
+          "bytes": 530529,
+          "sha256": "8186e623a39aeb1c94a78bcac45d9ab6fc8f128a1fcf5731627072fa04985d9d"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_200/actor/dcp_checkpoint/__0_0.distcp",
+          "bytes": 2291913757,
+          "sha256": "f7146faf047c73de2c534b41e1e8478052e8129ee1be5c30bfa2c7a4574fc4b3"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_200/actor/dcp_checkpoint/__1_0.distcp",
+          "bytes": 2296344005,
+          "sha256": "140d219e060fa05c083f963e1c43d76445b0726e2862c49ec59efa7f6141b0f2"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_200/actor/dcp_checkpoint/__2_0.distcp",
+          "bytes": 2296353682,
+          "sha256": "8c9a0493a9adf05ad1b1cde9be24ff07e753130298df9e94c35a6245b090cc8c"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_200/actor/dcp_checkpoint/__3_0.distcp",
+          "bytes": 2291938941,
+          "sha256": "d98d455804013342a3f2a9e7be5906a5a64e31e4b79e4589bdf2067f175dc9c1"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_200/actor/model_state_dict/full_weights.pt",
+          "bytes": 6957548034,
+          "sha256": "7c54222b99a8cc71d3814c004733c9390bb25930fbcb984ab41dfaa12acb4c0d"
+        }
+      ]
+    },
+    {
+      "step": 300,
+      "bytes": 16134628948,
+      "dcp_bytes": 9177080914,
+      "full_weights_bytes": 6957548034,
+      "files": [
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_300/actor/dcp_checkpoint/.metadata",
+          "bytes": 530529,
+          "sha256": "fc2fee88b607996c15450174e00a2dea371c9b79544d43ece3b75f9d2e693a46"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_300/actor/dcp_checkpoint/__0_0.distcp",
+          "bytes": 2291913757,
+          "sha256": "963af911529b04f6e4ca4d48090800fc60e621d7ff17dbb862725ea3baf68bb6"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_300/actor/dcp_checkpoint/__1_0.distcp",
+          "bytes": 2296344005,
+          "sha256": "d8aa2e6feacf95d7f1b001234af63c2788e81d6d01891b44ad6e33a8eef875a6"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_300/actor/dcp_checkpoint/__2_0.distcp",
+          "bytes": 2296353682,
+          "sha256": "c80bb00e98b3c7845c4b367ecd0d9700ec147934cf325fff8748651a79a5e4c7"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_300/actor/dcp_checkpoint/__3_0.distcp",
+          "bytes": 2291938941,
+          "sha256": "98bcb8047ba712ae277937866ca138df3259a6e7c3514242ca473d8fd71995bd"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_300/actor/model_state_dict/full_weights.pt",
+          "bytes": 6957548034,
+          "sha256": "ce531c841d49ff0950373dfa6a51ea6b19d88d950be0c6bc9650ea5852b4b087"
+        }
+      ]
+    },
+    {
+      "step": 400,
+      "bytes": 16134628948,
+      "dcp_bytes": 9177080914,
+      "full_weights_bytes": 6957548034,
+      "files": [
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_400/actor/dcp_checkpoint/.metadata",
+          "bytes": 530529,
+          "sha256": "c17ebaed899c543cd141f6eb8a06d4171d2498b9a6d55e23d8b8749066229f19"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_400/actor/dcp_checkpoint/__0_0.distcp",
+          "bytes": 2291913757,
+          "sha256": "1b3bf001c2c671bd6ce3af69e696a505c823e600e319244616f45c288301c9c0"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_400/actor/dcp_checkpoint/__1_0.distcp",
+          "bytes": 2296344005,
+          "sha256": "2f9b54334bc262f294972abf6c45b22155b93d32aa91140c539aa6d8a47be83f"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_400/actor/dcp_checkpoint/__2_0.distcp",
+          "bytes": 2296353682,
+          "sha256": "c77862057bdd174c40a7d7e6bd36167f9547ba01a9e11c0932a06ba2d0ba07ee"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_400/actor/dcp_checkpoint/__3_0.distcp",
+          "bytes": 2291938941,
+          "sha256": "02eb3cd92c4612b12a78f2ba8a94b8aa7a261850205324893fcef3f79d8b6d6b"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_400/actor/model_state_dict/full_weights.pt",
+          "bytes": 6957548034,
+          "sha256": "d4c3306fff520b88506e829202d45ef8edeb4a4305c5063c791e73fa928315a8"
+        }
+      ]
+    },
+    {
+      "step": 500,
+      "bytes": 16134628948,
+      "dcp_bytes": 9177080914,
+      "full_weights_bytes": 6957548034,
+      "files": [
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_500/actor/dcp_checkpoint/.metadata",
+          "bytes": 530529,
+          "sha256": "688a72898c4911169277c025980d15c0cf842a910e7cef6f49019e4fbcff4dae"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_500/actor/dcp_checkpoint/__0_0.distcp",
+          "bytes": 2291913757,
+          "sha256": "1d0bba1e99aed533108c3f6c57648821946d0470171543313d9c7040edcd5af2"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_500/actor/dcp_checkpoint/__1_0.distcp",
+          "bytes": 2296344005,
+          "sha256": "b5a0827b2345722718ce5a9d9c470d1580d9f34e870b69bc91b6a438cabbabea"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_500/actor/dcp_checkpoint/__2_0.distcp",
+          "bytes": 2296353682,
+          "sha256": "55c0c087f209a455fc0fef05c6841747652a895743198564538f0272cf6b2024"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_500/actor/dcp_checkpoint/__3_0.distcp",
+          "bytes": 2291938941,
+          "sha256": "b235e35852458533cef4c14410a467102991fba9a710a89158a9bdb5ec6e6f87"
+        },
+        {
+          "path": "results-formal-03/q0_high_precision_500/checkpoints/global_step_500/actor/model_state_dict/full_weights.pt",
+          "bytes": 6957548034,
+          "sha256": "7fb9bb6cde89eab1928717b9776a5fcbe39b66b622570d5bf3c4aa564d221ed0"
+        }
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 25,
+        "success_end": 0.71,
+        "success_end_count": 142,
+        "success_once": 0.835,
+        "success_once_count": 167
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 5,
+          "success_end": 0.7,
+          "success_end_count": 14,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 7,
+          "success_end": 0.5,
+          "success_end_count": 10,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 9,
+          "success_end": 0.45,
+          "success_end_count": 9,
+          "success_once": 0.9,
+          "success_once_count": 18
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.9,
+          "success_once_count": 18
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.65,
+          "success_end_count": 13,
+          "success_once": 0.65,
+          "success_once_count": 13
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 2,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.15,
+          "success_end_count": 3,
+          "success_once": 0.15,
+          "success_once_count": 3
+        }
+      },
+      "weight_step": 0,
+      "ranks": {
+        "0": 50,
+        "2": 50,
+        "1": 50,
+        "3": 50
+      },
+      "unique_task_trials": 200,
+      "first_episode_schema": [
+        "episode_length",
+        "horizon_completed",
+        "initial_state_sha256",
+        "rank",
+        "raw_terminated",
+        "raw_truncated",
+        "seed",
+        "simulator_seed",
+        "slot",
+        "success_end",
+        "success_once",
+        "task_id",
+        "terminated",
+        "trial_id",
+        "truncated",
+        "weight_step"
+      ]
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 26,
+        "success_end": 0.7,
+        "success_end_count": 140,
+        "success_once": 0.83,
+        "success_once_count": 166
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.9,
+          "success_end_count": 18,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 14,
+          "success_end": 0.1,
+          "success_end_count": 2,
+          "success_once": 0.8,
+          "success_once_count": 16
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 3,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 8,
+          "success_end": 0.45,
+          "success_end_count": 9,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.2,
+          "success_end_count": 4,
+          "success_once": 0.2,
+          "success_once_count": 4
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.55,
+          "success_end_count": 11,
+          "success_once": 0.55,
+          "success_once_count": 11
+        }
+      },
+      "weight_step": 100,
+      "ranks": {
+        "0": 50,
+        "2": 50,
+        "1": 50,
+        "3": 50
+      },
+      "unique_task_trials": 200,
+      "first_episode_schema": [
+        "episode_length",
+        "horizon_completed",
+        "initial_state_sha256",
+        "rank",
+        "raw_terminated",
+        "raw_truncated",
+        "seed",
+        "simulator_seed",
+        "slot",
+        "success_end",
+        "success_once",
+        "task_id",
+        "terminated",
+        "trial_id",
+        "truncated",
+        "weight_step"
+      ]
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 32,
+        "success_end": 0.615,
+        "success_end_count": 123,
+        "success_once": 0.775,
+        "success_once_count": 155
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.55,
+          "success_end_count": 11,
+          "success_once": 0.6,
+          "success_once_count": 12
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 19,
+          "success_end": 0.0,
+          "success_end_count": 0,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.9,
+          "success_once_count": 18
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 9,
+          "success_end": 0.3,
+          "success_end_count": 6,
+          "success_once": 0.75,
+          "success_once_count": 15
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 2,
+          "success_end": 0.3,
+          "success_end_count": 6,
+          "success_once": 0.4,
+          "success_once_count": 8
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.15,
+          "success_end_count": 3,
+          "success_once": 0.15,
+          "success_once_count": 3
+        }
+      },
+      "weight_step": 200,
+      "ranks": {
+        "0": 50,
+        "2": 50,
+        "1": 50,
+        "3": 50
+      },
+      "unique_task_trials": 200,
+      "first_episode_schema": [
+        "episode_length",
+        "horizon_completed",
+        "initial_state_sha256",
+        "rank",
+        "raw_terminated",
+        "raw_truncated",
+        "seed",
+        "simulator_seed",
+        "slot",
+        "success_end",
+        "success_once",
+        "task_id",
+        "terminated",
+        "trial_id",
+        "truncated",
+        "weight_step"
+      ]
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 29,
+        "success_end": 0.68,
+        "success_end_count": 136,
+        "success_once": 0.825,
+        "success_once_count": 165
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 6,
+          "success_end": 0.7,
+          "success_end_count": 14,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 2,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 11,
+          "success_end": 0.1,
+          "success_end_count": 2,
+          "success_once": 0.65,
+          "success_once_count": 13
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 6,
+          "success_end": 0.45,
+          "success_end_count": 9,
+          "success_once": 0.75,
+          "success_once_count": 15
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 4,
+          "success_end": 0.75,
+          "success_end_count": 15,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.1,
+          "success_end_count": 2,
+          "success_once": 0.1,
+          "success_once_count": 2
+        }
+      },
+      "weight_step": 300,
+      "ranks": {
+        "0": 50,
+        "2": 50,
+        "1": 50,
+        "3": 50
+      },
+      "unique_task_trials": 200,
+      "first_episode_schema": [
+        "episode_length",
+        "horizon_completed",
+        "initial_state_sha256",
+        "rank",
+        "raw_terminated",
+        "raw_truncated",
+        "seed",
+        "simulator_seed",
+        "slot",
+        "success_end",
+        "success_once",
+        "task_id",
+        "terminated",
+        "trial_id",
+        "truncated",
+        "weight_step"
+      ]
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 33,
+        "success_end": 0.715,
+        "success_end_count": 143,
+        "success_once": 0.88,
+        "success_once_count": 176
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.75,
+          "success_end_count": 15,
+          "success_once": 0.75,
+          "success_once_count": 15
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 9,
+          "success_end": 0.5,
+          "success_end_count": 10,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 5,
+          "success_end": 0.55,
+          "success_end_count": 11,
+          "success_once": 0.8,
+          "success_once_count": 16
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 11,
+          "success_end": 0.3,
+          "success_end_count": 6,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 5,
+          "success_end": 0.75,
+          "success_end_count": 15,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 2,
+          "success_end": 0.9,
+          "success_end_count": 18,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.45,
+          "success_end_count": 9,
+          "success_once": 0.5,
+          "success_once_count": 10
+        }
+      },
+      "weight_step": 400,
+      "ranks": {
+        "0": 50,
+        "2": 50,
+        "1": 50,
+        "3": 50
+      },
+      "unique_task_trials": 200,
+      "first_episode_schema": [
+        "episode_length",
+        "horizon_completed",
+        "initial_state_sha256",
+        "rank",
+        "raw_terminated",
+        "raw_truncated",
+        "seed",
+        "simulator_seed",
+        "slot",
+        "success_end",
+        "success_once",
+        "task_id",
+        "terminated",
+        "trial_id",
+        "truncated",
+        "weight_step"
+      ]
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 40,
+        "success_end": 0.68,
+        "success_end_count": 136,
+        "success_once": 0.88,
+        "success_once_count": 176
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 15,
+          "success_end": 0.25,
+          "success_end_count": 5,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 7,
+          "success_end": 0.5,
+          "success_end_count": 10,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 6,
+          "success_end": 0.6,
+          "success_end_count": 12,
+          "success_once": 0.9,
+          "success_once_count": 18
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 7,
+          "success_end": 0.65,
+          "success_end_count": 13,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 3,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.1,
+          "success_end_count": 2,
+          "success_once": 0.15,
+          "success_once_count": 3
+        }
+      },
+      "weight_step": 500,
+      "ranks": {
+        "0": 50,
+        "2": 50,
+        "1": 50,
+        "3": 50
+      },
+      "unique_task_trials": 200,
+      "first_episode_schema": [
+        "episode_length",
+        "horizon_completed",
+        "initial_state_sha256",
+        "rank",
+        "raw_terminated",
+        "raw_truncated",
+        "seed",
+        "simulator_seed",
+        "slot",
+        "success_end",
+        "success_once",
+        "task_id",
+        "terminated",
+        "trial_id",
+        "truncated",
+        "weight_step"
+      ]
+    }
+  ],
+  "updates": {
+    "count": 500,
+    "totals": {
+      "trajectories": 16000,
+      "terminated": 11245,
+      "truncated": 4747,
+      "both": 8
+    },
+    "last_optimizer_states": [
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "500": 198
+          },
+          "max": 500,
+          "min": 500,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 500,
+        "completed": 500,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 1,
+        "pre_calls": 1,
+        "rank": 0,
+        "running": false,
+        "scheduler_last_epoch": 500,
+        "step": 499,
+        "training_attempts": 500
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "500": 198
+          },
+          "max": 500,
+          "min": 500,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 500,
+        "completed": 500,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 1,
+        "pre_calls": 1,
+        "rank": 1,
+        "running": false,
+        "scheduler_last_epoch": 500,
+        "step": 499,
+        "training_attempts": 500
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "500": 198
+          },
+          "max": 500,
+          "min": 500,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 500,
+        "completed": 500,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 1,
+        "pre_calls": 1,
+        "rank": 2,
+        "running": false,
+        "scheduler_last_epoch": 500,
+        "step": 499,
+        "training_attempts": 500
+      },
+      {
+        "adam_step_range": {
+          "count": 198,
+          "distribution": {
+            "500": 198
+          },
+          "max": 500,
+          "min": 500,
+          "states_without_step": 0,
+          "uniform": true
+        },
+        "armed": null,
+        "attempts": 500,
+        "completed": 500,
+        "failure": null,
+        "optimizer_identity_matches": true,
+        "post_calls": 1,
+        "pre_calls": 1,
+        "rank": 3,
+        "running": false,
+        "scheduler_last_epoch": 500,
+        "step": 499,
+        "training_attempts": 500
+      }
+    ]
+  },
+  "asset_manifest_schema": [
+    "schema_version",
+    "repository",
+    "release_tag",
+    "created_utc",
+    "assets"
+  ]
+}

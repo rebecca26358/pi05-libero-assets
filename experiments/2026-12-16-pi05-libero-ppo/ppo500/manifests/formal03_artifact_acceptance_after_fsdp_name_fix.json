@@ -1,0 +1,696 @@
+{
+  "checkpoints": [
+    {
+      "adam_moments_loaded": false,
+      "adam_step_scalars": 198,
+      "comparison": "deterministic tensor sampling, NOT a full DCP value comparison",
+      "full_weights_finiteness": "all tensors, bounded CPU chunks",
+      "maximum_sample_tensor_bytes": 67108864,
+      "model_tensors": 675,
+      "rng_ranks": 4,
+      "sampled_model_keys": [
+        "fsdp_checkpoint.model.img.encoder.layers.7.norm1.bias",
+        "fsdp_checkpoint.model.img.encoder.layers.12.attn.in_proj_weight",
+        "fsdp_checkpoint.model.img.encoder.layers.2.attn.in_proj_weight",
+        "fsdp_checkpoint.model.llm.layers.12.attn.o_proj.1.weight",
+        "fsdp_checkpoint.model.img.encoder.layers.9.attn.out_proj.bias"
+      ],
+      "scheduler_count": 1,
+      "step": 100
+    },
+    {
+      "adam_moments_loaded": false,
+      "adam_step_scalars": 198,
+      "comparison": "deterministic tensor sampling, NOT a full DCP value comparison",
+      "full_weights_finiteness": "all tensors, bounded CPU chunks",
+      "maximum_sample_tensor_bytes": 67108864,
+      "model_tensors": 675,
+      "rng_ranks": 4,
+      "sampled_model_keys": [
+        "fsdp_checkpoint.model.img.encoder.layers.7.norm1.bias",
+        "fsdp_checkpoint.model.img.encoder.layers.12.attn.in_proj_weight",
+        "fsdp_checkpoint.model.img.encoder.layers.2.attn.in_proj_weight",
+        "fsdp_checkpoint.model.llm.layers.12.attn.o_proj.1.weight",
+        "fsdp_checkpoint.model.img.encoder.layers.9.attn.out_proj.bias"
+      ],
+      "scheduler_count": 1,
+      "step": 200
+    },
+    {
+      "adam_moments_loaded": false,
+      "adam_step_scalars": 198,
+      "comparison": "deterministic tensor sampling, NOT a full DCP value comparison",
+      "full_weights_finiteness": "all tensors, bounded CPU chunks",
+      "maximum_sample_tensor_bytes": 67108864,
+      "model_tensors": 675,
+      "rng_ranks": 4,
+      "sampled_model_keys": [
+        "fsdp_checkpoint.model.img.encoder.layers.7.norm1.bias",
+        "fsdp_checkpoint.model.img.encoder.layers.12.attn.in_proj_weight",
+        "fsdp_checkpoint.model.img.encoder.layers.2.attn.in_proj_weight",
+        "fsdp_checkpoint.model.llm.layers.12.attn.o_proj.1.weight",
+        "fsdp_checkpoint.model.img.encoder.layers.9.attn.out_proj.bias"
+      ],
+      "scheduler_count": 1,
+      "step": 300
+    },
+    {
+      "adam_moments_loaded": false,
+      "adam_step_scalars": 198,
+      "comparison": "deterministic tensor sampling, NOT a full DCP value comparison",
+      "full_weights_finiteness": "all tensors, bounded CPU chunks",
+      "maximum_sample_tensor_bytes": 67108864,
+      "model_tensors": 675,
+      "rng_ranks": 4,
+      "sampled_model_keys": [
+        "fsdp_checkpoint.model.img.encoder.layers.7.norm1.bias",
+        "fsdp_checkpoint.model.img.encoder.layers.12.attn.in_proj_weight",
+        "fsdp_checkpoint.model.img.encoder.layers.2.attn.in_proj_weight",
+        "fsdp_checkpoint.model.llm.layers.12.attn.o_proj.1.weight",
+        "fsdp_checkpoint.model.img.encoder.layers.9.attn.out_proj.bias"
+      ],
+      "scheduler_count": 1,
+      "step": 400
+    },
+    {
+      "adam_moments_loaded": false,
+      "adam_step_scalars": 198,
+      "comparison": "deterministic tensor sampling, NOT a full DCP value comparison",
+      "full_weights_finiteness": "all tensors, bounded CPU chunks",
+      "maximum_sample_tensor_bytes": 67108864,
+      "model_tensors": 675,
+      "rng_ranks": 4,
+      "sampled_model_keys": [
+        "fsdp_checkpoint.model.img.encoder.layers.7.norm1.bias",
+        "fsdp_checkpoint.model.img.encoder.layers.12.attn.in_proj_weight",
+        "fsdp_checkpoint.model.img.encoder.layers.2.attn.in_proj_weight",
+        "fsdp_checkpoint.model.llm.layers.12.attn.o_proj.1.weight",
+        "fsdp_checkpoint.model.img.encoder.layers.9.attn.out_proj.bias"
+      ],
+      "scheduler_count": 1,
+      "step": 500
+    }
+  ],
+  "completed_updates": 500,
+  "cuda_initialized": false,
+  "evaluation_episodes": 1200,
+  "evaluation_steps": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+  ],
+  "evaluations": [
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 25,
+        "success_end": 0.71,
+        "success_end_count": 142,
+        "success_once": 0.835,
+        "success_once_count": 167
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 5,
+          "success_end": 0.7,
+          "success_end_count": 14,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 7,
+          "success_end": 0.5,
+          "success_end_count": 10,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 9,
+          "success_end": 0.45,
+          "success_end_count": 9,
+          "success_once": 0.9,
+          "success_once_count": 18
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.9,
+          "success_once_count": 18
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.65,
+          "success_end_count": 13,
+          "success_once": 0.65,
+          "success_once_count": 13
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 2,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.15,
+          "success_end_count": 3,
+          "success_once": 0.15,
+          "success_once_count": 3
+        }
+      },
+      "weight_step": 0
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 26,
+        "success_end": 0.7,
+        "success_end_count": 140,
+        "success_once": 0.83,
+        "success_once_count": 166
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.9,
+          "success_end_count": 18,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 14,
+          "success_end": 0.1,
+          "success_end_count": 2,
+          "success_once": 0.8,
+          "success_once_count": 16
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 3,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 8,
+          "success_end": 0.45,
+          "success_end_count": 9,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.2,
+          "success_end_count": 4,
+          "success_once": 0.2,
+          "success_once_count": 4
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.55,
+          "success_end_count": 11,
+          "success_once": 0.55,
+          "success_once_count": 11
+        }
+      },
+      "weight_step": 100
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 32,
+        "success_end": 0.615,
+        "success_end_count": 123,
+        "success_once": 0.775,
+        "success_once_count": 155
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.55,
+          "success_end_count": 11,
+          "success_once": 0.6,
+          "success_once_count": 12
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 19,
+          "success_end": 0.0,
+          "success_end_count": 0,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.9,
+          "success_once_count": 18
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 9,
+          "success_end": 0.3,
+          "success_end_count": 6,
+          "success_once": 0.75,
+          "success_once_count": 15
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 2,
+          "success_end": 0.3,
+          "success_end_count": 6,
+          "success_once": 0.4,
+          "success_once_count": 8
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.15,
+          "success_end_count": 3,
+          "success_once": 0.15,
+          "success_once_count": 3
+        }
+      },
+      "weight_step": 200
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 29,
+        "success_end": 0.68,
+        "success_end_count": 136,
+        "success_once": 0.825,
+        "success_once_count": 165
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 6,
+          "success_end": 0.7,
+          "success_end_count": 14,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 2,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 11,
+          "success_end": 0.1,
+          "success_end_count": 2,
+          "success_once": 0.65,
+          "success_once_count": 13
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 6,
+          "success_end": 0.45,
+          "success_end_count": 9,
+          "success_once": 0.75,
+          "success_once_count": 15
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 4,
+          "success_end": 0.75,
+          "success_end_count": 15,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.1,
+          "success_end_count": 2,
+          "success_once": 0.1,
+          "success_once_count": 2
+        }
+      },
+      "weight_step": 300
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 33,
+        "success_end": 0.715,
+        "success_end_count": 143,
+        "success_once": 0.88,
+        "success_once_count": 176
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.75,
+          "success_end_count": 15,
+          "success_once": 0.75,
+          "success_once_count": 15
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 9,
+          "success_end": 0.5,
+          "success_end_count": 10,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 5,
+          "success_end": 0.55,
+          "success_end_count": 11,
+          "success_once": 0.8,
+          "success_once_count": 16
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 11,
+          "success_end": 0.3,
+          "success_end_count": 6,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 5,
+          "success_end": 0.75,
+          "success_end_count": 15,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 2,
+          "success_end": 0.9,
+          "success_end_count": 18,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.45,
+          "success_end_count": 9,
+          "success_once": 0.5,
+          "success_once_count": 10
+        }
+      },
+      "weight_step": 400
+    },
+    {
+      "overall": {
+        "episodes": 200,
+        "once_but_end_failed": 40,
+        "success_end": 0.68,
+        "success_end_count": 136,
+        "success_once": 0.88,
+        "success_once_count": 176
+      },
+      "per_task": {
+        "0": {
+          "episodes": 20,
+          "once_but_end_failed": 15,
+          "success_end": 0.25,
+          "success_end_count": 5,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "1": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "2": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "3": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 0.95,
+          "success_end_count": 19,
+          "success_once": 0.95,
+          "success_once_count": 19
+        },
+        "4": {
+          "episodes": 20,
+          "once_but_end_failed": 7,
+          "success_end": 0.5,
+          "success_end_count": 10,
+          "success_once": 0.85,
+          "success_once_count": 17
+        },
+        "5": {
+          "episodes": 20,
+          "once_but_end_failed": 6,
+          "success_end": 0.6,
+          "success_end_count": 12,
+          "success_once": 0.9,
+          "success_once_count": 18
+        },
+        "6": {
+          "episodes": 20,
+          "once_but_end_failed": 0,
+          "success_end": 1.0,
+          "success_end_count": 20,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "7": {
+          "episodes": 20,
+          "once_but_end_failed": 7,
+          "success_end": 0.65,
+          "success_end_count": 13,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "8": {
+          "episodes": 20,
+          "once_but_end_failed": 3,
+          "success_end": 0.85,
+          "success_end_count": 17,
+          "success_once": 1.0,
+          "success_once_count": 20
+        },
+        "9": {
+          "episodes": 20,
+          "once_but_end_failed": 1,
+          "success_end": 0.1,
+          "success_end_count": 2,
+          "success_once": 0.15,
+          "success_once_count": 3
+        }
+      },
+      "weight_step": 500
+    }
+  ],
+  "optimizer_journals": [
+    {
+      "post_completed": 500,
+      "pre_rejected_not_completed": 0,
+      "rank": 0
+    },
+    {
+      "post_completed": 500,
+      "pre_rejected_not_completed": 0,
+      "rank": 1
+    },
+    {
+      "post_completed": 500,
+      "pre_rejected_not_completed": 0,
+      "rank": 2
+    },
+    {
+      "post_completed": 500,
+      "pre_rejected_not_completed": 0,
+      "rank": 3
+    }
+  ],
+  "run_directory": "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500",
+  "scope": "Trusted local artifact acceptance only; no training executed, no independent online/Q0 provenance attestation. Model value comparison is sampling, not full comparison.",
+  "status": "artifact_contract_passed",
+  "totals": {
+    "both": 8,
+    "terminated": 11245,
+    "trajectories": 16000,
+    "truncated": 4747
+  }
+}

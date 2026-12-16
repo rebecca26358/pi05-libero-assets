@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "training_or_evaluation_started": false,
+  "cpu_test_count": 9,
+  "test_log": "report-assets-500/loss_tests.log",
+  "cuda_visible_devices": "",
+  "dont_write_bytecode": "1",
+  "markdown_update_rows": 500,
+  "relative_links_checked": 84,
+  "missing_links": [],
+  "source_only_completed_update": 500,
+  "source_sha256": "6fe191f6e25a7f56fdec53d484af2b40b65d6c1dbdc254f1743e4567275c6b58",
+  "original_and_loss_noncheckpoint_hashes_rechecked": 82,
+  "full_checkpoint_files_previously_hashed_and_sizes_rechecked": 30,
+  "PNG": {
+    "format": "PNG",
+    "width": 2100,
+    "height": 2250,
+    "mode": "RGBA"
+  },
+  "PNG_opened_with_Read": true,
+  "interface": "refresh_loss_outputs(source_run, continuation_run, output_dir) -> dict",
+  "validation_scope": "Offline ledger/asset analysis and CPU script tests only; original Adam moments not loaded."
+}

@@ -80,4 +80,34 @@ class FetchTests(unittest.TestCase):
             fetch.install_group('tokenizer',self.dest,self.base,manifest,bundles)
             self.assertEqual((self.dest/'openpi/big_vision/paligemma_tokenizer.model').read_bytes(),b)
         finally:fetch.REPO_DIR=old
+    def test_checkpoint_manifest_cli_verify(self):
+        from contextlib import redirect_stdout
+        from unittest.mock import patch
+        manifest_dir = self.base / 'experiment'
+        manifest_dir.mkdir()
+        (manifest_dir / 'ASSET_MANIFEST.json').write_text(json.dumps({'assets': {'checkpoint400': self.group}}))
+        (manifest_dir / 'BUNDLE_MANIFEST.json').write_text(json.dumps({'groups': {}}))
+        for name, data in self.contents.items():
+            target = self.dest / self.group['install_subdir'] / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+        output = io.StringIO()
+        argv = ['fetch_assets.py', '--dest', str(self.dest), '--manifest-dir', str(manifest_dir), '--only', 'checkpoint400', '--verify-only']
+        with patch.object(sys, 'argv', argv), redirect_stdout(output):
+            fetch.main()
+        self.assertIn('"checkpoint400"', output.getvalue())
+        self.assertIn('"complete": true', output.getvalue())
+    def test_unknown_manifest_group_rejected(self):
+        from contextlib import redirect_stderr
+        from unittest.mock import patch
+        manifest_dir = self.base / 'experiment'
+        manifest_dir.mkdir()
+        (manifest_dir / 'ASSET_MANIFEST.json').write_text(json.dumps({'assets': {'checkpoint400': self.group}}))
+        (manifest_dir / 'BUNDLE_MANIFEST.json').write_text('{}')
+        argv = ['fetch_assets.py', '--dest', str(self.dest), '--manifest-dir', str(manifest_dir), '--only', 'model']
+        with patch.object(sys, 'argv', argv), patch.object(fetch, 'install_group') as install, redirect_stderr(io.StringIO()):
+            with self.assertRaises(SystemExit) as raised:
+                fetch.main()
+        self.assertEqual(raised.exception.code, 2)
+        install.assert_not_called()
 if __name__=='__main__':unittest.main(verbosity=2)

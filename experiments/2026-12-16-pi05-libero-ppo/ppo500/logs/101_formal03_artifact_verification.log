@@ -1,0 +1,3 @@
+{"started": "2026-12-15T09:09:41.023396+00:00", "command": ["/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/runtime/venv/bin/python", "-I", "-B", "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/verify_run.py", "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/results-formal-03/q0_high_precision_500", "--report", "/home/qyy569872/rlinf-phyai-repro-20261212/tooling/ppo500-20261214-a1/manifests/formal03_artifact_acceptance.json"]}
+Verification failed: VerificationError: Missing/too few model metadata keys
+{"ended": "2026-12-15T09:10:13.828682+00:00", "exit_code": 1}
