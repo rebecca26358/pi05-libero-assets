@@ -43,6 +43,18 @@
 | 100 | 0.01812585 | 0.01821869 |
 | 200 | 0.01730307 | 0.01742502 |
 
+## QAT 方案的参考来源
+
+这套方案不是复现某一篇论文。参考来源与实际实现分别是：
+
+| 来源 | 实际借鉴及边界 |
+| --- | --- |
+| NVIDIA Model Optimizer 的 [Quantization-Aware Training and Distillation](https://nvidia.github.io/Model-Optimizer/guides/quantization_aware_training_and_distillation.html) | 参考前向模拟量化、反向用恒等直通估计（STE）传梯度的做法。本实验使用自写适配器，不调用 ModelOpt。A100 上执行 E4M3FN 量化—反量化（QDQ），再做 FP32 矩阵乘法，不是原生 FP8 计算。 |
+| [π₀.₅](https://arxiv.org/abs/2504.16054)、[Flow Matching](https://arxiv.org/abs/2210.02747) 与 RLinf/OpenPI | 沿用 OpenPI 的连续动作监督目标：给教师动作加噪，训练学生预测对应的速度场。不直接回归最终动作，也不在训练时在线调用教师预测速度场。 |
+| [旧项目 SimF8/v2](../NEW_MACHINE_EXPERIMENT_GUIDE.md) | 参考权重按整矩阵、激活按单样本完整 10-token 动作块计算 scale 的设计；不直接复用旧权重或 58 样本验证方案。 |
+
+**本实验自行设计的部分**是把上述做法用于 LIBERO：用高精度 PPO400 采集末态成功轨迹，以教师的模型空间动作为监督，只对实际执行所对应的前 5 步 × 7 维计算损失；仅在动作专家前 15 层的 gate/up 和 down 投影中启用模拟量化。从官方 SFT Q0 出发，以 `5e-7` 固定预热 50 步，通过闭环评估门槛后再接在线 PPO。PPO400 只提供离线数据，不是学生的续训起点。
+
 ## 正式评估（四组共 800 回合）
 
 真实 PhyAI Engine 和单槽 LIBERO；每组 10 个任务 × 20 个固定初态，每回合完整执行 240 个控制步。各组按任务、初态编号、初态 SHA256 和噪声种子逐回合配对，并额外确认 9,600 个实际噪声块的摘要在各组完全一致。四组均通过 819 个 Engine 权重键校验，监管退出码为 0，评估优化器更新为 0。
