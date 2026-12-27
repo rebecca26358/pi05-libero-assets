@@ -1,0 +1,54 @@
+{
+  "source": "LIBERO actual reset result via EnvServer",
+  "group_size": 8,
+  "records": [
+    {
+      "slot": 0,
+      "reset_id": 425,
+      "task": 8,
+      "trial": 25
+    },
+    {
+      "slot": 1,
+      "reset_id": 425,
+      "task": 8,
+      "trial": 25
+    },
+    {
+      "slot": 2,
+      "reset_id": 425,
+      "task": 8,
+      "trial": 25
+    },
+    {
+      "slot": 3,
+      "reset_id": 425,
+      "task": 8,
+      "trial": 25
+    },
+    {
+      "slot": 4,
+      "reset_id": 425,
+      "task": 8,
+      "trial": 25
+    },
+    {
+      "slot": 5,
+      "reset_id": 425,
+      "task": 8,
+      "trial": 25
+    },
+    {
+      "slot": 6,
+      "reset_id": 425,
+      "task": 8,
+      "trial": 25
+    },
+    {
+      "slot": 7,
+      "reset_id": 425,
+      "task": 8,
+      "trial": 25
+    }
+  ]
+}

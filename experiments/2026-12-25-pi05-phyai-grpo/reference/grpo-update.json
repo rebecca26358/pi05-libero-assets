@@ -1,0 +1,17 @@
+{
+  "parameter": "_fsdp_wrapped_module.action_out_proj._fsdp_wrapped_module.bias",
+  "sample_span": [
+    0,
+    32
+  ],
+  "before": "b9555b3c672bc3e33369a8246bd64308b04638196902860caf17930f6d413c60",
+  "after": "6f245fc078c68f9625d6fb5da1816ba39ce8aba40a021bb355878da02ee5280e",
+  "optimizer_steps_before": [
+    0
+  ],
+  "optimizer_steps_after": [
+    1
+  ],
+  "grad_norm": 6.728301048278809,
+  "value_head": false
+}

@@ -1,0 +1,36 @@
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+├──────────────────────────────────────────────────── Metric Table ────────────────────────────────────────────────────┤
+│ Global Step:    1/1 │ Progress: ████████████████████████████████████████ │ 100.0%                                    │
+│ Elapsed: 06:59 │ ETA: 00:00 │ Step Time: 419.249s                                                                    │
+├──────────────────────────────────────────────────────── Time ────────────────────────────────────────────────────────┤
+│                                                                                                                      │
+│actor/actor/compute_adv=0.268          │actor/actor/recompute_logprobs=65.975  │actor/actor/recv_traj=173.7           │
+│actor/actor/sync_model_to_rollout=1.583│actor/run_training=153.8               │actor_training=153.8                  │
+│cal_adv_and_returns=0.315              │env/env/bootstrap_step=21.175          │env/env_interact_step=10.857          │
+│env/interact=173.2                     │env/run_interact_once=173.2            │generate_rollouts=173.7               │
+│rollout/generate_one_epoch=173.1       │rollout/predict=139.0                  │rollout/rollout/generate=173.1        │
+│rollout/sync_model_from_actor=2.562    │step=418.7                             │sync_weights=1.643                    │
+│                                                                                                                      │
+├──────────────────────────────────────────────────── Environment ─────────────────────────────────────────────────────┤
+│                                                                                                                      │
+│episode_len=240.0                      │num_trajectories=8                     │return=0.75                           │
+│reward=0.0077239987                    │success_once=0.75                      │                                      │
+│                                                                                                                      │
+├────────────────────────────────────────────────────── Rollout ───────────────────────────────────────────────────────┤
+│                                                                                                                      │
+│advantages_max=0.935                   │advantages_mean=-0.260                 │advantages_min=-0.935                 │
+│loss_mask_fraction=0.562               │rewards=0.0037                         │                                      │
+│                                                                                                                      │
+├─────────────────────────────────────────────────── Training/Actor ───────────────────────────────────────────────────┤
+│                                                                                                                      │
+│actor/approx_kl=0.0000                 │actor/behav_approx_kl=6.92e-04         │actor/clip_fraction=0.0000            │
+│actor/clipped_ratio=0.948              │actor/dual_clip_fraction=0.0000        │actor/dual_cliped_ratio=0.0000        │
+│actor/entropy_loss=0.0000              │actor/grad_norm=6.728                  │actor/importance_sampling_clip_fracti…│
+│actor/importance_sampling_weight=0.950 │actor/importance_sampling_weight_max=0…│actor/lr=5.00e-06                     │
+│actor/policy_loss=-0.0090              │actor/policy_loss_abs=0.937            │actor/ratio=0.948                     │
+│actor/ratio_abs=0.0000                 │actor/recomputed_logprob_abs_diff=0.038│actor/rollout_train_joint_logprob_gap…│
+│actor/rollout_train_logprob_gap=0.0045 │actor/total_loss=-9.39e-05             │                                      │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+

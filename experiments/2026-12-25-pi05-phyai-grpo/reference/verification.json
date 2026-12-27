@@ -1,0 +1,26 @@
+{
+  "optimizer_updates": 1,
+  "group_rewards": [
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+  ],
+  "gradient_norm": 6.728301048278809,
+  "phyai_hot_load": [
+    [
+      "0",
+      "208"
+    ],
+    [
+      "1",
+      "208"
+    ]
+  ],
+  "dcp": "training/libero_spatial_grpo_openpi_pi05_phyai/checkpoints/global_step_1/actor/dcp_checkpoint",
+  "independent_restore": "not checked"
+}

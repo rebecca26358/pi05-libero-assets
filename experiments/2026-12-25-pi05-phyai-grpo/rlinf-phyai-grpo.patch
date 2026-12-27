@@ -1,0 +1,163 @@
+diff --git a/.github/workflows/ci-tests.yml b/.github/workflows/ci-tests.yml
+index 4b55101..0b576cb 100644
+--- a/.github/workflows/ci-tests.yml
++++ b/.github/workflows/ci-tests.yml
+@@ -377,6 +377,7 @@ jobs:
+               - 'rlinf/envs/sim/habitat/**'
+               - 'rlinf/envs/sim/diffusion/**'
+               - 'examples/embodiment/config/env/libero*.yaml'
++              - 'examples/embodiment/config/libero_spatial_grpo_openpi_pi05_phyai.yaml'
+               - 'examples/embodiment/config/env/maniskill*.yaml'
+               - 'examples/embodiment/config/env/manikill*.yaml'
+               - 'examples/embodiment/config/env/gsenv*.yaml'
+diff --git a/examples/embodiment/config/libero_spatial_grpo_openpi_pi05_phyai.yaml b/examples/embodiment/config/libero_spatial_grpo_openpi_pi05_phyai.yaml
+new file mode 100644
+index 0000000..a36ce78
+--- /dev/null
++++ b/examples/embodiment/config/libero_spatial_grpo_openpi_pi05_phyai.yaml
+@@ -0,0 +1,30 @@
++defaults:
++  - libero_spatial_grpo_openpi_pi05
++  - hybrid_engines/phyai@rollout.phyai
++  - weight_syncer/bucket_syncer@weight_syncer
++  - _self_
++
++runner:
++  logger:
++    experiment_name: "libero_spatial_grpo_openpi_pi05_phyai"
++
++algorithm:
++  recompute_logprobs: True
++  importance_sampling_fix: True
++  importance_sampling_clip: 1.0
++
++rollout:
++  rollout_backend: phyai
++  collect_final_values: False
++  phyai:
++    plugin: pi05
++    use_cuda_graph: True
++    runtime:
++      flashinfer_workspace_bytes: 4294967296
++
++actor:
++  model:
++    openpi:
++      action_horizon: 10
++    openpi_data:
++      norm_stats_path: ${actor.model.model_path}/physical-intelligence/libero/norm_stats.json
+diff --git a/rlinf/config.py b/rlinf/config.py
+index e117027..c8445d0 100644
+--- a/rlinf/config.py
++++ b/rlinf/config.py
+@@ -2325,19 +2325,23 @@ def validate_embodied_cfg(cfg):
+                 "Expected actor.model.openpi.num_images_in_input=2 for PhyAI "
+                 f"training, got {num_images}."
+             )
+-            assert model_cfg.get("add_value_head", False), (
+-                "Expected actor.model.add_value_head=True for PhyAI training, "
+-                f"got {model_cfg.get('add_value_head')!r}."
+-            )
+-            assert openpi_cfg.get("value_after_vlm", False), (
+-                "Expected actor.model.openpi.value_after_vlm=True for PhyAI "
+-                f"training, got {openpi_cfg.get('value_after_vlm')!r}."
+-            )
+-            value_vlm_mode = openpi_cfg.get("value_vlm_mode", "mean_token")
+-            assert value_vlm_mode == "mean_token", (
+-                "Expected actor.model.openpi.value_vlm_mode='mean_token' for "
+-                f"PhyAI training, got {value_vlm_mode!r}."
+-            )
++            add_value_head = model_cfg.get("add_value_head", False)
++            if adv_type != "grpo" or loss_type != "actor":
++                assert add_value_head, (
++                    "Expected actor.model.add_value_head=True for PhyAI training "
++                    f"with adv_type={adv_type!r}, loss_type={loss_type!r}, "
++                    f"got {add_value_head!r}."
++                )
++            if add_value_head:
++                assert openpi_cfg.get("value_after_vlm", False), (
++                    "Expected actor.model.openpi.value_after_vlm=True for PhyAI "
++                    f"training, got {openpi_cfg.get('value_after_vlm')!r}."
++                )
++                value_vlm_mode = openpi_cfg.get("value_vlm_mode", "mean_token")
++                assert value_vlm_mode == "mean_token", (
++                    "Expected actor.model.openpi.value_vlm_mode='mean_token' for "
++                    f"PhyAI training, got {value_vlm_mode!r}."
++                )
+             assert not openpi_cfg.get("joint_logprob", False), (
+                 "Expected actor.model.openpi.joint_logprob=False for PhyAI "
+                 f"training, got {openpi_cfg.get('joint_logprob')!r}."
+diff --git a/tests/unit_tests/test_models.py b/tests/unit_tests/test_models.py
+index b686f53..7f1281f 100644
+--- a/tests/unit_tests/test_models.py
++++ b/tests/unit_tests/test_models.py
+@@ -5225,14 +5225,20 @@ def test_phyai_eval_sends_the_preprocessed_observation_to_the_engine(monkeypatch
+ 
+ 
+ @_requires_phyai
+-def test_phyai_train_predict_returns_the_actor_replay_contract(monkeypatch):
++@pytest.mark.parametrize("add_value_head", [True, False])
++def test_phyai_train_predict_returns_the_actor_replay_contract(
++    monkeypatch, add_value_head
++):
+     batch_size = 2
+     cfg = _phyai_cfg(
+         openpi={"noise_method": "flow_sde", "noise_level": 0.5, "ignore_last": True}
+     )
++    cfg.actor.model.add_value_head = add_value_head
+     worker, engine, _ = _init_phyai_worker(monkeypatch, cfg)
+     env_obs = _phyai_env_obs(batch_size)
+     rollout_result = _phyai_rollout_result(batch_size)
++    if not add_value_head:
++        rollout_result.raw_values = None
+     engine.result = rollout_result
+ 
+     def select_denoise_step(low, high):
+@@ -5251,6 +5257,7 @@ def test_phyai_train_predict_returns_the_actor_replay_contract(monkeypatch):
+     expected_actions = model_actions[:, :5, :7] + normalized_state[:, :1, None]
+     (request,) = engine.requests
+     assert request.pixel_values.dtype is torch.float32
++    assert request.compute_values is add_value_head
+     assert request.noise is None
+     assert request.step_noise is None
+     torch.testing.assert_close(
+@@ -5261,7 +5268,10 @@ def test_phyai_train_predict_returns_the_actor_replay_contract(monkeypatch):
+     assert torch.equal(
+         result["prev_logprobs"], rollout_result.transition_logprobs[:, 1, :5, :7]
+     )
+-    assert torch.equal(result["prev_values"], torch.tensor([[1.0], [2.0]]))
++    if add_value_head:
++        assert torch.equal(result["prev_values"], torch.tensor([[1.0], [2.0]]))
++    else:
++        assert result["prev_values"] is None
+     forward_inputs = result["forward_inputs"]
+     assert torch.equal(forward_inputs["chains"], rollout_result.chains)
+     assert forward_inputs["denoise_inds"].eq(1).all()
+@@ -5347,6 +5357,27 @@ def test_phyai_example_config_validates_and_shares_the_actor_checkpoint(
+     )
+ 
+ 
++@pytest.mark.cpu_only
++def test_phyai_grpo_example_validates_without_a_value_head(monkeypatch):
++    from hydra import compose, initialize_config_dir
++
++    config_dir = Path(__file__).resolve().parents[2] / "examples/embodiment/config"
++    monkeypatch.setenv("EMBODIED_PATH", str(config_dir.parent))
++    with initialize_config_dir(config_dir=str(config_dir), version_base=None):
++        cfg = compose(config_name="libero_spatial_grpo_openpi_pi05_phyai")
++    validate_embodied_cfg(cfg)
++
++    assert cfg.rollout.rollout_backend == "phyai"
++    assert cfg.algorithm.adv_type == "grpo"
++    assert cfg.algorithm.loss_type == "actor"
++    assert cfg.env.train.group_size == cfg.algorithm.group_size == 8
++    assert cfg.algorithm.recompute_logprobs
++    assert cfg.algorithm.importance_sampling_fix
++    assert cfg.weight_syncer.type == "bucket"
++    assert not cfg.actor.model.add_value_head
++    assert not cfg.rollout.collect_final_values
++
++
+ def test_phyai_training_requires_bucket_weight_sync(phyai_example_cfg):
+     phyai_example_cfg.weight_syncer.type = "patch"
+ 

@@ -1,0 +1,5 @@
+(RolloutGroup(rank=0) pid=1961) INFO:phyai.weights.loader:load_pretrained(official-model): loaded=811 | missing=0 | optional_missing=0 | unexpected=0 | casts=232
+(RolloutGroup(rank=0) pid=1961) [INFO 03:51:48 RolloutGroup-Rank-0][phyai_rollout_worker.py:1131] PhyAI hot weight update applied: version=0, loaded=208.
+(RolloutGroup(rank=0) pid=1961) Generating Rollout Epochs: 100%|██████████| 1/1 [02:53<00:00, 173.14s/it]Generating Rollout Epochs: 100%|██████████| 1/1 [02:53<00:00, 173.15s/it]
+[INFO 03:57:16 RLinf] Saving checkpoint at step 1.
+(RolloutGroup(rank=0) pid=1961) [INFO 03:58:45 RolloutGroup-Rank-0][phyai_rollout_worker.py:1131] PhyAI hot weight update applied: version=1, loaded=208.
